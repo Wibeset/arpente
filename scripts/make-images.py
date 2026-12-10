@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Draws the site's images until the app can be captured: the app icon and favicons, the Open Graph cards and
-the row of app screens, in English and French. Everything is drawn as HTML and SVG, then rendered by Chrome.
+"""Draws the site's images: the app icon and favicons, the Open Graph cards and the maps of the "2 km or 18 km"
+section. Everything is drawn as HTML and SVG, then rendered by Chrome.
 
-    python3 scripts/make-images.py            # everything
-    python3 scripts/make-images.py screens    # or: icons, og, walks
+    python3 scripts/make-images.py            # icons, og and walks
+    python3 scripts/make-images.py og         # or: icons, walks
 
-Needs Google Chrome and cwebp (brew install webp). Once the app exists, replace the screens
-with real captures from the simulator, like scripts/capture-screens.sh in ../porcom.
+The row of app screens now comes from the app itself: scripts/capture-screens.sh. The mock-ups drawn before
+the launch can still be drawn with `screens`, which overwrites those captures.
+
+Needs Google Chrome and cwebp (brew install webp).
 """
 
 import math
@@ -534,6 +536,6 @@ def make_walks():
 
 
 if __name__ == "__main__":
-    jobs = sys.argv[1:] or ["icons", "screens", "og", "walks"]
+    jobs = sys.argv[1:] or ["icons", "og", "walks"]
     for job in jobs:
         {"icons": make_icons, "screens": make_screens, "og": make_og, "walks": make_walks}[job]()

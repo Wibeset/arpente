@@ -53,17 +53,21 @@ novembre 2026 : à revoir.
   Pas de prix précis pour les autres apps (ils changent selon le pays) : seulement le modèle (gratuite, abonnement…).
 - **Script** : `assets/main.js` (le même que Reliure) affiche dans le téléphone l’écran de la section en cours de lecture
   (`data-screen`) et ajoute les points de navigation ; sans JavaScript, le premier écran reste affiché.
-- **Images** : `python3 scripts/make-images.py` dessine l’icône et les favicons, les images Open Graph, les cinq
-  écrans de la rangée et les deux cartes de la section « 2 km ou 18 km » (`icons`, `og`, `screens` ou `walks` pour
-  n’en refaire qu’une partie). Il lui faut Google Chrome et `cwebp`.
+- **Images** : `python3 scripts/make-images.py` dessine l’icône et les favicons, les images Open Graph et les deux
+  cartes de la section « 2 km ou 18 km » (`icons`, `og` ou `walks` pour n’en refaire qu’une partie). Il lui faut
+  Google Chrome et `cwebp`.
+- **Captures** : `scripts/capture-screens.sh` (ou `… fr`, `… en`) construit `../arpente-ios`, le lance dans le
+  simulateur iPhone 18 Pro Max avec les marches d’exemple, en mode sombre, et capture les cinq écrans de la rangée
+  dans `assets/screens/{en,fr}/` ; les pages espagnoles montrent les écrans anglais. L’écran d’enregistrement suit
+  un trajet simulé sur le mont Royal (environ 3 min). Le script construit l’état courant de `../arpente-ios` :
+  le faire depuis la version publiée. `make-images.py screens` redessine les anciennes maquettes par-dessus.
 - **Prévisualiser** : ouvrir `index.html`, ou `python3 -m http.server` à la racine puis http://localhost:8000.
 - **Publier** : un push sur `main` déploie avec `.github/workflows/pages.yml`.
 
 ## Avant le lancement
 
-- **Captures** : l’app n’existe pas encore (`../arpente-ios` est vide). Les écrans de la rangée sont des maquettes
-  dessinées par `make-images.py`. Quand l’app tournera, les remplacer par de vraies captures du simulateur, comme
-  `../porcom/scripts/capture-screens.sh`, et faire de même pour l’icône (`assets/icon.svg` est une proposition).
+- **Icône** : `assets/icon.svg` et les favicons sont dessinés par `make-images.py` ; vérifier qu’ils
+  correspondent à l’icône de l’app publiée.
 - **Fonctionnalités** : le texte suppose l’enregistrement GPS, Apple Plans pour les cartes, les notes et photos,
   la synchro iCloud et l’export GPX. Ajuster les pages, le JSON-LD, `llms.txt` et la politique de confidentialité
   si l’app diffère.
