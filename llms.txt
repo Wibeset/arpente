@@ -4,7 +4,7 @@
 
 Key facts:
 
-- Platform: iPhone only (not available on Android or the web). Coming soon to the App Store.
+- Platform: iPhone only (not available on Android or the web). Available on the App Store: https://apps.apple.com/app/id6831821909
 - Languages: the app is in English and French. This website is in English, French and Spanish.
 - Price: free, with no ads, no subscription and no account.
 - Idea: a journal of explorations rather than a fitness tracker. A 2 km walk around the block and an 18 km hike in the mountains are both worth keeping.

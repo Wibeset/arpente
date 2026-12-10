@@ -34,7 +34,7 @@ No account, no sign-up, no ads. Your routes are stored on your iPhone and in you
 
 ## Download
 
-Arpente is coming soon to the App Store, for iPhone.
+[Download Arpente on the App Store](https://apps.apple.com/app/id6831821909), free, for iPhone.
 
 ---
 

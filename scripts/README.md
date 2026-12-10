@@ -68,6 +68,6 @@ novembre 2026 : à revoir.
   la synchro iCloud et l’export GPX. Ajuster les pages, le JSON-LD, `llms.txt` et la politique de confidentialité
   si l’app diffère.
 - **Domaine** : `CNAME` pointe vers `arpente.app`. À confirmer, et à remplacer partout si c’est un autre domaine.
-- **App Store** : à la sortie, transformer « Coming soon to the App Store » / « Bientôt sur l’App Store » (en-tête,
-  titre, appel à l’action) en lien vers l’App Store, régénérer le QR code (il mène à arpente.app pour l’instant)
-  et ajouter `apple-itunes-app` et `installUrl` dans le JSON-LD.
+- **App Store** : l’app est sortie (id `6831821909`, https://apps.apple.com/app/id6831821909). Chaque page a
+  `apple-itunes-app` et un lien « App Store ↗ » en tête du pied de page ; le JSON-LD de l’accueil a `installUrl`.
+  `assets/qr.svg` (inutilisé) mène encore à arpente.app.

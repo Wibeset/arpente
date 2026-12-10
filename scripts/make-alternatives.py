@@ -207,6 +207,7 @@ def build(lang, pid, slugs, published, content, all_content):
 {alternates}
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0a0a0b">
+  <meta name="apple-itunes-app" content="app-id=6831821909">
   <link rel="icon" href="{rel('favicon.ico')}" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="{rel('assets/favicon-32x32.png')}">
   <link rel="icon" type="image/png" sizes="16x16" href="{rel('assets/favicon-16x16.png')}">
@@ -279,6 +280,7 @@ def build(lang, pid, slugs, published, content, all_content):
 
   <footer>
     <nav aria-label="{e(ui['footer_label'])}">
+      <a href="https://apps.apple.com/app/id6831821909">App Store ↗</a>
 {footer}
     </nav>
     <p>{ui['made']}</p>

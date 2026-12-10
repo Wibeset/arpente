@@ -202,7 +202,6 @@ h1 { isolation: isolate; }
   transition: border-color 0.25s ease, background-color 0.25s ease;
 }
 .store:hover { border-color: var(--white); background: rgba(255, 255, 255, 0.04); }
-.store.is-soon { color: var(--muted); }
 .store svg { width: 18px; height: 18px; fill: currentColor; }
 
 .soon { color: var(--faint); white-space: nowrap; }
