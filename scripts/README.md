@@ -1,9 +1,15 @@
 # Travailler sur le site d’Arpente
 
 Du HTML statique, une feuille de style et un petit script, publiés par GitHub Pages. Le design est celui de
-Reliure (`../reliure`) : fond encre `#0a0a0b`, titres en Headland One (`assets/fonts/`), texte en Helvetica, et
-l’accueil en deux colonnes, le texte à gauche et un grand iPhone à droite. Le vert forêt d’Arpente, éclairci
-(`#8cc4a0`), sert d’accent : trait de surligneur du titre, halo derrière le téléphone, anneaux de focus.
+Reliure (`../reliure`) : fond encre `#0a0a0b`, titres en Headland One (`assets/fonts/`), texte en Helvetica. Le vert
+forêt d’Arpente, éclairci (`#8cc4a0`), sert d’accent sur les pages intérieures.
+
+L’accueil reprend le langage de l’app iOS (`../arpente-ios`, `Encre.swift` et `ArpenteHalo.swift`) : tracés vert
+feuille lumineux, filets pointillés, une couleur par fonction (les teintes du mode sombre de l’app, `--walk`,
+`--journal`, `--gold`…) et icônes en deux tons, bouton pilule blanc. Une barre collante en haut, puis le hero et les
+cinq écrans à gauche, un grand iPhone collant à droite sur le halo de l’app ; ensuite le journal (deux sorties en
+cartes), les fonctionnalités, quatre randonnées, la FAQ ouverte en deux colonnes, les autres apps et un dernier appel
+centré. Pas de surtitres ni de numérotation. Les trois accueils s’éditent à la main.
 
 ## Pages
 
@@ -81,8 +87,10 @@ Quelques règles posées par l’audit SEO de décembre 2026 :
   titres des répertoires (`REGIONS` de `{en,fr,es}.py`) : à mettre à jour à chaque ajout.
 - **Pied de page** : le même sur toutes les pages, écrit par `scripts/footer.py` (utilisé par les deux
   générateurs) ; les pages écrites à la main portent le même HTML.
-- **Script** : `assets/main.js` (le même que Reliure) affiche dans le téléphone l’écran de la section en cours de lecture
-  (`data-screen`) et ajoute les points de navigation ; sans JavaScript, le premier écran reste affiché.
+- **Script** : `assets/main.js` affiche dans le téléphone l’écran de l’étape en cours de lecture (`.step[data-screen]`)
+  ou de celle dont on a touché le titre, allume l’étape dans sa couleur, colore le halo (`data-halo`) et ajoute les
+  points sous le téléphone ; sans JavaScript, le premier écran reste affiché. Sous 960 px, le téléphone collant
+  disparaît et chaque écran s’affiche sous son texte (`.shot`).
 - **Images** : `python3 scripts/make-images.py` dessine l’icône et les favicons, les images Open Graph et les deux
   cartes de la section « 2 km ou 18 km » (`icons`, `og` ou `walks` pour n’en refaire qu’une partie). Il lui faut
   Google Chrome et `cwebp`.
