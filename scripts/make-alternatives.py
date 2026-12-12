@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent / "alternatives"))
+import footer as site_footer  # noqa: E402
 
 SITE = "https://arpente.app"
 TODAY = "2026-11-23"
@@ -37,7 +38,7 @@ PAGES = [
 LOCALE = {"en": "en_CA", "fr": "fr_CA", "es": "es_ES"}
 LANG_NAME = {"en": "English", "fr": "Français", "es": "Español"}
 
-# Per language: home, privacy page, the other guides (path, label, blurb) and the footer links.
+# Per language: home, privacy page and the other guides (path, label, blurb). The footer is in footer.py.
 LANG = {
     "en": {
         "home": "",
@@ -47,15 +48,9 @@ LANG = {
             ("private-hiking-tracker/", "Private hiking tracker", "A private hiking tracker, with no account"),
             ("gpx-export/", "GPX export", "Export a walk or hike as GPX on iPhone"),
             ("free-walking-app/", "Free walking app", "A free walking app for iPhone, really free"),
-            ("quebec-hikes/", "Hikes in Québec", "Three great hikes in Québec"),
+            ("quebec-hikes/", "Hikes in Québec", "Eight great hikes in Québec"),
+            ("canada-hikes/", "Hikes in Canada", "Six great hikes across Canada"),
             ("montreal-walks/", "Walks in Montréal", "Three walks in Montréal"),
-        ],
-        "footer": [
-            ("support/", "Support"), ("privacy/", "Privacy"),
-            ("strava-alternative/", "Strava alternative"), ("alltrails-alternative/", "AllTrails alternative"),
-            ("komoot-alternative/", "Komoot alternative"), ("gpx-export/", "GPX export"),
-            ("walking-journal/", "Walking journal"), ("quebec-hikes/", "Hikes in Québec"),
-            ("montreal-walks/", "Walks in Montréal"),
         ],
     },
     "fr": {
@@ -66,15 +61,9 @@ LANG = {
             ("fr/suivi-randonnee-sans-compte/", "Suivi de randonnée sans compte", "Un suivi de randonnée privé, sans compte"),
             ("fr/export-gpx/", "Export GPX", "Exporter une marche ou une randonnée en GPX sur iPhone"),
             ("fr/application-marche-gratuite/", "Application de marche gratuite", "Une application de marche gratuite pour iPhone, vraiment gratuite"),
-            ("fr/randonnees-quebec/", "Randonnées au Québec", "Trois belles randonnées au Québec"),
+            ("fr/randonnees-quebec/", "Randonnées au Québec", "Huit belles randonnées au Québec"),
+            ("fr/randonnees-canada/", "Randonnées au Canada", "Six belles randonnées au Canada"),
             ("fr/marches-montreal/", "Marches à Montréal", "Trois marches à Montréal"),
-        ],
-        "footer": [
-            ("fr/assistance/", "Assistance"), ("fr/confidentialite/", "Confidentialité"),
-            ("fr/alternative-strava/", "Alternative à Strava"), ("fr/alternative-alltrails/", "Alternative à AllTrails"),
-            ("fr/alternative-komoot/", "Alternative à Komoot"), ("fr/export-gpx/", "Export GPX"),
-            ("fr/journal-de-marche/", "Journal de marche"), ("fr/randonnees-quebec/", "Randonnées au Québec"),
-            ("fr/marches-montreal/", "Marches à Montréal"),
         ],
     },
     "es": {
@@ -85,15 +74,9 @@ LANG = {
             ("es/seguimiento-senderismo-sin-cuenta/", "Seguimiento de senderismo sin cuenta", "Un seguimiento de senderismo privado, sin cuenta"),
             ("es/exportar-gpx/", "Exportar GPX", "Exportar una caminata o ruta en GPX en iPhone"),
             ("es/app-caminar-gratis/", "App para caminar gratis", "Una app gratis para caminar en iPhone, gratis de verdad"),
-            ("es/rutas-quebec/", "Rutas en Quebec", "Tres grandes rutas de senderismo en Quebec"),
+            ("es/rutas-quebec/", "Rutas en Quebec", "Ocho grandes rutas de senderismo en Quebec"),
+            ("es/rutas-canada/", "Rutas en Canadá", "Seis grandes rutas de senderismo en Canadá"),
             ("es/paseos-montreal/", "Paseos en Montreal", "Tres paseos en Montreal"),
-        ],
-        "footer": [
-            ("es/soporte/", "Soporte"), ("es/privacidad/", "Privacidad"),
-            ("es/alternativa-strava/", "Alternativa a Strava"), ("es/alternativa-alltrails/", "Alternativa a AllTrails"),
-            ("es/alternativa-komoot/", "Alternativa a Komoot"), ("es/exportar-gpx/", "Exportar en GPX"),
-            ("es/diario-de-caminatas/", "Diario de caminatas"), ("es/rutas-quebec/", "Rutas en Quebec"),
-            ("es/paseos-montreal/", "Paseos en Montreal"),
         ],
     },
 }
@@ -188,11 +171,7 @@ def build(lang, pid, slugs, published, content, all_content):
         f'        <li><span class="name"><a href="{rel(p)}">{e(l)}</a></span><p>{e(b)}</p></li>' for p, l, b in guides
     )
 
-    footer = "\n".join(
-        f'      <a href="{rel(p)}"{" aria-current=\"page\"" if p == here else ""}>{e(l)}</a>' for p, l in cfg["footer"]
-    ) + "\n" + "\n".join(
-        f'      <a href="{rel(path(l, slugs[l]))}" hreflang="{l}" lang="{l}">{LANG_NAME[l]}</a>' for l in LANGS if l != lang
-    )
+    footer = site_footer.render(lang, rel(""), {l: path(l, slugs[l]) for l in LANGS if l != lang}, here)
 
     og_alt = "\n".join(f'  <meta property="og:locale:alternate" content="{LOCALE[l]}">' for l in LANGS if l != lang)
 
@@ -278,13 +257,7 @@ def build(lang, pid, slugs, published, content, all_content):
     </article>
   </main>
 
-  <footer>
-    <nav aria-label="{e(ui['footer_label'])}">
-      <a href="https://apps.apple.com/app/id6831821909">App Store ↗</a>
 {footer}
-    </nav>
-    <p>{ui['made']}</p>
-  </footer>
   <script src="{rel('assets/main.js')}" defer></script>
 </body>
 </html>

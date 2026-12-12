@@ -19,7 +19,6 @@ UI = {
     "more": "Más guías",
     "alt_label": "Alternativa a {name}",
     "alt_blurb": "Las mejores alternativas a {name} para caminar y hacer senderismo",
-    "footer_label": "Pie de página",
     "made": "Hecho con <svg class=\"heart\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"amor\"><path d=\"M12 21.6 10.3 20C4.2 14.5 0 10.8 0 6.3 0 2.7 2.8 0 6.3 0c2 0 4 .9 5.7 2.5C13.7.9 15.7 0 17.7 0 21.2 0 24 2.7 24 6.3c0 4.5-4.2 8.2-10.3 13.7Z\"/></svg> por <a href=\"https://wibeset.ca\">Wibeset</a>. Desarrollado en Canadá.",
     "list_name": "Las mejores alternativas a {name}",
 }

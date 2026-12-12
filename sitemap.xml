@@ -410,7 +410,7 @@
   </url>
   <url>
     <loc>https://arpente.app/quebec-hikes/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/"/>
@@ -418,7 +418,7 @@
   </url>
   <url>
     <loc>https://arpente.app/fr/randonnees-quebec/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/"/>
@@ -426,11 +426,371 @@
   </url>
   <url>
     <loc>https://arpente.app/es/rutas-quebec/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/mont-albert/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-albert/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/mont-albert/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-albert/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/mont-albert/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-albert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-albert/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/acropole-des-draveurs/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/acropole-des-draveurs/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/acropole-des-draveurs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/sentier-de-la-statue/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/sentier-de-la-statue/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/sentier-de-la-statue/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/mont-jacques-cartier/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-jacques-cartier/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/mont-jacques-cartier/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-jacques-cartier/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/mont-jacques-cartier/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-jacques-cartier/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-jacques-cartier/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/mont-du-lac-des-cygnes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-du-lac-des-cygnes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/mont-du-lac-des-cygnes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-du-lac-des-cygnes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/mont-du-lac-des-cygnes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-du-lac-des-cygnes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-du-lac-des-cygnes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/les-loups/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/les-loups/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/les-loups/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/les-loups/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/les-loups/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/les-loups/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/les-loups/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/la-roche/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/la-roche/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/la-roche/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/la-roche/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/la-roche/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/la-roche/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/la-roche/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/quebec-hikes/pic-champlain/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/pic-champlain/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-quebec/pic-champlain/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/pic-champlain/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-quebec/pic-champlain/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/pic-champlain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/pic-champlain/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/lake-agnes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/lake-agnes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/lake-agnes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/lake-agnes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/lake-agnes/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/lake-agnes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/lake-agnes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/wilcox-pass/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/wilcox-pass/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/wilcox-pass/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/wilcox-pass/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/wilcox-pass/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/wilcox-pass/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/wilcox-pass/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/garibaldi-lake/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/garibaldi-lake/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/garibaldi-lake/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/garibaldi-lake/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/garibaldi-lake/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/garibaldi-lake/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/garibaldi-lake/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/the-grotto/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/the-grotto/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/the-grotto/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/the-grotto/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/the-grotto/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/the-grotto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/the-grotto/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/skyline-trail/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/skyline-trail/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/skyline-trail/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/skyline-trail/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/skyline-trail/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/skyline-trail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/skyline-trail/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/gros-morne-mountain/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/gros-morne-mountain/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/gros-morne-mountain/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/gros-morne-mountain/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/gros-morne-mountain/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/gros-morne-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/gros-morne-mountain/"/>
   </url>
   <url>
     <loc>https://arpente.app/montreal-walks/</loc>
@@ -455,78 +815,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/marches-montreal/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/paseos-montreal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/montreal-walks/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/quebec-hikes/mont-albert/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-albert/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/fr/randonnees-quebec/mont-albert/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-albert/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/es/rutas-quebec/mont-albert/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/mont-albert/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/mont-albert/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/quebec-hikes/acropole-des-draveurs/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/es/rutas-quebec/acropole-des-draveurs/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/acropole-des-draveurs/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/acropole-des-draveurs/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/quebec-hikes/sentier-de-la-statue/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
-  </url>
-  <url>
-    <loc>https://arpente.app/es/rutas-quebec/sentier-de-la-statue/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-quebec/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-quebec/sentier-de-la-statue/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/quebec-hikes/sentier-de-la-statue/"/>
   </url>
   <url>
     <loc>https://arpente.app/montreal-walks/lachine-canal/</loc>

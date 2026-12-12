@@ -35,7 +35,7 @@
 </head>
 <body>
   <a class="skip" href="#main">Ir al contenido</a>
-  <main id="main">
+  <main id="main" class="with-promo">
     <article class="legal hike">
       <nav class="breadcrumb" aria-label="Ruta de navegación">
         <ol>
@@ -85,9 +85,6 @@
         <figure><img src="../../../assets/hikes/royal/photo-3.webp" width="1200" height="1500" alt="La cruz del Mont Royal iluminada al anochecer" loading="lazy" decoding="async"><figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:Croix_du_mont_Royal_August_2017_01.jpg" rel="noopener">Arild Vågen</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="license noopener">CC BY-SA 4.0</a></figcaption></figure>
       </div>
 
-      <h2>Guarda el día con Arpente</h2>
-      <p>Toca grabar al salir y guarda el iPhone en el bolsillo. Arpente dibuja tu recorrido y mide la distancia, el tiempo y el desnivel, incluso con la pantalla apagada. Añade una foto y una nota, y la salida queda en tu diario. <a href="../../../es/">Descubre Arpente</a>.</p>
-
       <h2>Otras salidas</h2>
       <ul class="hike-cards">
         <li class="hike-card"><a href="../../../es/rutas-quebec/mont-albert/"><img src="../../../assets/hikes/albert/photo-1.webp" width="1200" height="919" alt="" loading="lazy" decoding="async"><span class="hike-name">Mont Albert</span><span class="hike-facts">11,6 km ida y vuelta por la cara norte, o un circuito de 17,3 km</span></a></li>
@@ -99,24 +96,55 @@
 
       <p class="note">El trazado del mapa es orientativo, calculado con BRouter sobre datos de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL); altitudes SRTM. No sustituye al mapa oficial del parque. Las distancias, desniveles y tiempos de la tabla vienen de fuentes de los parques: consulta las condiciones antes de ir.</p>
     </article>
+    <aside class="promo" aria-labelledby="promo-title">
+      <p class="promo-tag">Arpente para iPhone</p>
+      <h2 id="promo-title">Guarda el día con Arpente</h2>
+      <p>Toca grabar y guarda el iPhone en el bolsillo. Arpente dibuja tu recorrido y mide la distancia, el tiempo y el desnivel, incluso con la pantalla apagada.</p>
+      <p class="promo-free">Gratis, sin cuenta, sin anuncios y sin suscripción.</p>
+      <div class="promo-actions"><a class="store" href="https://apps.apple.com/app/id6831821909"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1ZM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5Z"/></svg>Descárgala en el App Store</a><a class="store promo-more" href="../../../es/">Descubre Arpente</a></div>
+      <figure class="promo-shot"><div class="device"><img src="../../../assets/screens/en/home.webp" width="750" height="1630" alt="Inicio: las caminatas de la semana sobre el mapa, con sus kilómetros, pasos y tiempo" loading="lazy" decoding="async"></div></figure>
+    </aside>
   </main>
 
-  <footer>
-    <nav aria-label="Pie de página">
-      <a href="https://apps.apple.com/app/id6831821909">App Store ↗</a>
-      <a href="../../../es/soporte/">Soporte</a>
-      <a href="../../../es/privacidad/">Privacidad</a>
-      <a href="../../../es/alternativa-strava/">Alternativa a Strava</a>
-      <a href="../../../es/alternativa-alltrails/">Alternativa a AllTrails</a>
-      <a href="../../../es/alternativa-komoot/">Alternativa a Komoot</a>
-      <a href="../../../es/exportar-gpx/">Exportar en GPX</a>
-      <a href="../../../es/diario-de-caminatas/">Diario de caminatas</a>
-      <a href="../../../es/rutas-quebec/">Rutas en Quebec</a>
-      <a href="../../../es/paseos-montreal/">Paseos en Montreal</a>
-      <a href="../../../montreal-walks/mount-royal/" hreflang="en" lang="en">English</a>
-      <a href="../../../fr/marches-montreal/mont-royal/" hreflang="fr" lang="fr">Français</a>
-    </nav>
-    <p>Hecho con <svg class="heart" viewBox="0 0 24 22" role="img" aria-label="amor"><path d="M12 21.6 10.3 20C4.2 14.5 0 10.8 0 6.3 0 2.7 2.8 0 6.3 0c2 0 4 .9 5.7 2.5C13.7.9 15.7 0 17.7 0 21.2 0 24 2.7 24 6.3c0 4.5-4.2 8.2-10.3 13.7Z"/></svg> por <a href="https://wibeset.ca">Wibeset</a>. Desarrollado en Canadá.</p>
+  <footer class="site-footer">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="foot-logo" href="../../../es/"><img src="../../../assets/icon.png" width="36" height="36" alt="" loading="lazy" decoding="async">Arpente</a>
+        <p>El diario de tus caminatas y excursiones para iPhone. Gratis, sin cuenta, sin anuncios y sin suscripción.</p>
+        <a class="store" href="https://apps.apple.com/app/id6831821909"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1ZM13.9 4.9c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5Z"/></svg>Descárgala en el App Store</a>
+      </div>
+      <nav aria-label="Pie de página">
+        <div>
+          <p class="foot-title">Salidas</p>
+          <ul>
+            <li><a href="../../../es/rutas-quebec/">Rutas en Quebec</a></li>
+            <li><a href="../../../es/rutas-canada/">Rutas en Canadá</a></li>
+            <li><a href="../../../es/paseos-montreal/">Paseos en Montreal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-title">Comparar</p>
+          <ul>
+            <li><a href="../../../es/alternativa-strava/">Alternativa a Strava</a></li>
+            <li><a href="../../../es/alternativa-alltrails/">Alternativa a AllTrails</a></li>
+            <li><a href="../../../es/alternativa-komoot/">Alternativa a Komoot</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="foot-title">La app</p>
+          <ul>
+            <li><a href="../../../es/diario-de-caminatas/">Diario de caminatas</a></li>
+            <li><a href="../../../es/exportar-gpx/">Exportar en GPX</a></li>
+            <li><a href="../../../es/soporte/">Soporte</a></li>
+            <li><a href="../../../es/privacidad/">Privacidad</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>Hecho con <svg class="heart" viewBox="0 0 24 22" role="img" aria-label="amor"><path d="M12 21.6 10.3 20C4.2 14.5 0 10.8 0 6.3 0 2.7 2.8 0 6.3 0c2 0 4 .9 5.7 2.5C13.7.9 15.7 0 17.7 0 21.2 0 24 2.7 24 6.3c0 4.5-4.2 8.2-10.3 13.7Z"/></svg> por <a href="https://wibeset.ca">Wibeset</a>. Desarrollado en Canadá.</p>
+      <nav class="foot-lang" aria-label="Idioma"><a href="../../../montreal-walks/mount-royal/" hreflang="en" lang="en">English</a><a href="../../../fr/marches-montreal/mont-royal/" hreflang="fr" lang="fr">Français</a><span aria-current="true">Español</span></nav>
+    </div>
   </footer>
   <script src="../../../assets/main.js" defer></script>
 </body>

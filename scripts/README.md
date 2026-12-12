@@ -29,7 +29,8 @@ qu’en anglais et en français : les pages espagnoles le disent, et le JSON-LD 
 | `/private-hiking-tracker/` | `/fr/suivi-randonnee-sans-compte/` | `/es/seguimiento-senderismo-sin-cuenta/` |
 | `/gpx-export/` | `/fr/export-gpx/` | `/es/exportar-gpx/` |
 | `/free-walking-app/` | `/fr/application-marche-gratuite/` | `/es/app-caminar-gratis/` |
-| `/quebec-hikes/` (+ `mont-albert/`, `acropole-des-draveurs/`, `sentier-de-la-statue/`) | `/fr/randonnees-quebec/` (mêmes fiches) | `/es/rutas-quebec/` (mêmes fiches) |
+| `/quebec-hikes/` (+ `mont-albert/`, `acropole-des-draveurs/`, `sentier-de-la-statue/`, `mont-jacques-cartier/`, `mont-du-lac-des-cygnes/`, `les-loups/`, `la-roche/`, `pic-champlain/`) | `/fr/randonnees-quebec/` (mêmes fiches) | `/es/rutas-quebec/` (mêmes fiches) |
+| `/canada-hikes/` (+ `lake-agnes/`, `wilcox-pass/`, `garibaldi-lake/`, `the-grotto/`, `skyline-trail/`, `gros-morne-mountain/`) | `/fr/randonnees-canada/` (mêmes fiches) | `/es/rutas-canada/` (mêmes fiches) |
 | `/montreal-walks/` (+ `lachine-canal/`, `mount-royal/`) | `/fr/marches-montreal/` (+ `canal-de-lachine/`, `mont-royal/`) | `/es/paseos-montreal/` (+ `canal-de-lachine/`, `mont-royal/`) |
 
 Chaque page déclare ses trois équivalents (`hreflang`) et le pied de page mène aux deux autres langues. Les liens
@@ -37,7 +38,7 @@ sont relatifs ; seule `404.html` garde des liens depuis la racine. Le français 
 `? ! : ;`), l’espagnol aussi (« tú »). Arpente est « une app » : on l’accorde au féminin.
 
 Les guides (SEO) suivent le gabarit `.legal` de Reliure. Les fiches de randonnée ont une photo, les faits clés
-(chiffres des parcs : Sépaq, Parcs Canada, Ville de Montréal), une carte et un profil d’altitude
+(chiffres des parcs : Sépaq, Parcs Canada, BC Parks, Ville de Montréal), une carte et un profil d’altitude
 (`assets/hikes/<id>/map.svg` et `profile.svg`) et une galerie. Le tracé des cartes est indicatif : calculé avec
 BRouter sur les données OpenStreetMap (© contributeurs OpenStreetMap, ODbL), altitudes SRTM. Les photos viennent de
 Wikimedia Commons, sous licence libre, avec le crédit sous chacune : garder ces crédits. Les comparatifs datent de
@@ -51,6 +52,15 @@ novembre 2026 : à revoir.
   comparatif) ne s’éditent pas à la main. Le texte est dans `scripts/alternatives/{en,fr,es}.py` ; lancer
   `python3 scripts/make-alternatives.py` pour réécrire les 30 pages et leurs entrées dans `sitemap.xml` et `llms.txt`.
   Pas de prix précis pour les autres apps (ils changent selon le pays) : seulement le modèle (gratuite, abonnement…).
+- **Randonnées** : les deux répertoires (Québec, Canada) et les fiches ajoutées après les trois premières ne
+  s’éditent pas à la main. Les lieux, tracés et crédits photo sont dans `scripts/hikes/common.py`, le texte dans
+  `scripts/hikes/{en,fr,es}.py` (l’interface dans `ui_{en,fr,es}.py`) ; lancer `python3 scripts/make-hikes.py` pour
+  réécrire les pages, les cartes « D’autres sorties » des trois fiches écrites à la main, et leurs entrées dans
+  `sitemap.xml` et `llms.txt`. Le français reçoit ses espaces insécables au moment d’écrire. Pour une nouvelle
+  fiche, `python3 scripts/make-hike-assets.py <id>` calcule le tracé (BRouter), dessine `map.svg` et `profile.svg`
+  (Overpass, souvent saturé : le script réessaie) et télécharge les photos de Commons ; les téléchargements sont
+  gardés dans `scripts/.cache/`, et la longueur du tracé dans `scripts/hikes/lengths.json`, reprise dans la légende.
+  Plusieurs chiffres de la Sépaq viennent d’extraits de recherche (sepaq.com refuse les robots) : à vérifier.
 - **Script** : `assets/main.js` (le même que Reliure) affiche dans le téléphone l’écran de la section en cours de lecture
   (`data-screen`) et ajoute les points de navigation ; sans JavaScript, le premier écran reste affiché.
 - **Images** : `python3 scripts/make-images.py` dessine l’icône et les favicons, les images Open Graph et les deux

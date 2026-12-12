@@ -19,7 +19,6 @@ UI = {
     "more": "More guides",
     "alt_label": "{name} alternative",
     "alt_blurb": "The best {name} alternatives for walks and hikes",
-    "footer_label": "Footer",
     "made": "Made with <svg class=\"heart\" viewBox=\"0 0 24 22\" role=\"img\" aria-label=\"love\"><path d=\"M12 21.6 10.3 20C4.2 14.5 0 10.8 0 6.3 0 2.7 2.8 0 6.3 0c2 0 4 .9 5.7 2.5C13.7.9 15.7 0 17.7 0 21.2 0 24 2.7 24 6.3c0 4.5-4.2 8.2-10.3 13.7Z\"/></svg> by <a href=\"https://wibeset.ca\">Wibeset</a>. Developed in Canada.",
     "list_name": "The best {name} alternatives",
 }
