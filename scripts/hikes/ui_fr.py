@@ -26,7 +26,6 @@ UI = {
     "discover": "Découvre Arpente",
     "others": "D’autres sorties",
     "note": "Le tracé de la carte est indicatif, calculé avec BRouter sur les données d’OpenStreetMap (© contributeurs OpenStreetMap, ODbL) ; altitudes SRTM. Il ne remplace pas la carte officielle du parc. Les distances, dénivelés et durées du tableau viennent des sources des parcs : vérifie les conditions avant de partir.",
-    "cards": "Les fiches",
     "keep_hub": "Garde la journée",
     "download_heading": "Télécharger Arpente",
     "download": '<a href="https://apps.apple.com/app/id6831821909">Télécharge Arpente sur l’App Store</a> : gratuite, pour iPhone, sans compte, sans pub et sans abonnement. <a href="{up}fr/">Découvre Arpente</a>.',
@@ -47,3 +46,16 @@ GUIDES = [
     ("fr/randonnees-canada/", "Randonnées au Canada", "CANADA_BLURB"),
     ("fr/marches-montreal/", "Marches à Montréal", "Trois marches à Montréal"),
 ]
+
+# The hubs' sections, one per area (see AREAS in common.py).
+AREA_NAMES = {
+    "gaspesie": "Gaspésie et Bas-Saint-Laurent",
+    "charlevoix": "Charlevoix",
+    "saguenay": "Saguenay–Lac-Saint-Jean",
+    "quebec-city": "Autour de Québec",
+    "south": "Montréal, Laurentides et Cantons-de-l’Est",
+    "rockies": "Les Rocheuses, en Alberta",
+    "bc": "Colombie-Britannique",
+    "ontario": "Ontario",
+    "atlantic": "Provinces de l’Atlantique",
+}

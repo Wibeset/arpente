@@ -61,6 +61,12 @@ novembre 2026 : à revoir.
   (Overpass, souvent saturé : le script réessaie) et télécharge les photos de Commons ; les téléchargements sont
   gardés dans `scripts/.cache/`, et la longueur du tracé dans `scripts/hikes/lengths.json`, reprise dans la légende.
   Plusieurs chiffres de la Sépaq viennent d’extraits de recherche (sepaq.com refuse les robots) : à vérifier.
+  Chaque fiche a une `area` (voir `AREAS` dans `common.py`) : les répertoires regroupent leurs fiches par région,
+  dans cet ordre, avec les noms de `AREA_NAMES` (`ui_{en,fr,es}.py`). Une fiche peut avoir 1 à 3 photos ;
+  `crop` (un rapport largeur/hauteur) recadre un panorama au centre. Le nombre de fiches est écrit dans les
+  titres des répertoires (`REGIONS` de `{en,fr,es}.py`) : à mettre à jour à chaque ajout.
+- **Pied de page** : le même sur toutes les pages, écrit par `scripts/footer.py` (utilisé par les deux
+  générateurs) ; les pages écrites à la main portent le même HTML.
 - **Script** : `assets/main.js` (le même que Reliure) affiche dans le téléphone l’écran de la section en cours de lecture
   (`data-screen`) et ajoute les points de navigation ; sans JavaScript, le premier écran reste affiché.
 - **Images** : `python3 scripts/make-images.py` dessine l’icône et les favicons, les images Open Graph et les deux

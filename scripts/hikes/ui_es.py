@@ -26,7 +26,6 @@ UI = {
     "discover": "Descubre Arpente",
     "others": "Otras salidas",
     "note": "El trazado del mapa es orientativo, calculado con BRouter sobre datos de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL); altitudes SRTM. No sustituye al mapa oficial del parque. Las distancias, desniveles y tiempos de la tabla vienen de fuentes de los parques: consulta las condiciones antes de ir.",
-    "cards": "Las fichas",
     "keep_hub": "Guarda el día",
     "download_heading": "Descarga Arpente",
     "download": '<a href="https://apps.apple.com/app/id6831821909">Descarga Arpente en el App Store</a>: gratis, para iPhone, sin cuenta, sin anuncios y sin suscripción. <a href="{up}es/">Descubre Arpente</a>.',
@@ -47,3 +46,16 @@ GUIDES = [
     ("es/rutas-canada/", "Rutas en Canadá", "CANADA_BLURB"),
     ("es/paseos-montreal/", "Paseos en Montreal", "Tres paseos en Montreal"),
 ]
+
+# The hubs' sections, one per area (see AREAS in common.py).
+AREA_NAMES = {
+    "gaspesie": "Gaspesia y Bajo San Lorenzo",
+    "charlevoix": "Charlevoix",
+    "saguenay": "Saguenay–Lac-Saint-Jean",
+    "quebec-city": "Alrededor de la ciudad de Quebec",
+    "south": "Montreal, los Laurentides y los Cantones del Este",
+    "rockies": "Las Rocosas, en Alberta",
+    "bc": "Columbia Británica",
+    "ontario": "Ontario",
+    "atlantic": "Canadá atlántico",
+}

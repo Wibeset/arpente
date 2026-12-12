@@ -32,7 +32,8 @@ from common import HIKES  # noqa: E402
 UA = "arpente-site-builder/1.0 (static site maps)"
 W, H = 1200, 800
 BG, ACCENT, TEXT, WATER, WATER_TEXT = "#101112", "#8cc4a0", "#e1e1e1", "#1b3042", "#8fb0c8"
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+OVERPASS = ["https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter",
+            "https://overpass.kumi.systems/api/interpreter"]
 FONT = "Helvetica Neue, Helvetica, Arial, sans-serif"
 
 
@@ -497,15 +498,26 @@ def photos(hike, folder):
         if out.exists():
             continue
         title = "File:" + ph["file"]
+        meta = fetch("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo"
+                     "&iiprop=size&titles=" + urllib.parse.quote(title))
+        w0, h0 = (lambda ii: (ii["width"], ii["height"]))(next(iter(meta["query"]["pages"].values()))["imageinfo"][0])
+        # "crop": a width/height ratio, for panoramas: take a thumbnail tall enough, then keep its centre.
+        ratio = ph.get("crop")
+        want = 1200 if not ratio or w0 / h0 <= ratio else min(w0, math.ceil(1200 * (w0 / h0) / ratio))
         info = fetch("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo"
-                     "&iiprop=url|size&iiurlwidth=1200&titles=" + urllib.parse.quote(title))
+                     f"&iiprop=url|size&iiurlwidth={want}&titles=" + urllib.parse.quote(title))
         page = next(iter(info["query"]["pages"].values()))
         ii = page["imageinfo"][0]
-        src = ii["thumburl"] if ii["width"] > 1200 else ii["url"]
+        src = ii["thumburl"] if ii["width"] > want else ii["url"]
         raw = fetch(src, binary=True)
         tmp = CACHE / ("photo" + Path(urllib.parse.urlparse(src).path).suffix.lower())
         tmp.write_bytes(raw)
-        subprocess.run(["cwebp", "-quiet", "-q", "78", "-m", "6", "-resize", "1200", "0", str(tmp), "-o", str(out)], check=True)
+        crop = []
+        if ratio and w0 / h0 > ratio:
+            sw, sh = ii.get("thumbwidth", ii["width"]), ii.get("thumbheight", ii["height"])
+            cw = round(sh * ratio)
+            crop = ["-crop", str((sw - cw) // 2), "0", str(cw), str(sh)]
+        subprocess.run(["cwebp", "-quiet", "-q", "78", "-m", "6", *crop, "-resize", "1200", "0", str(tmp), "-o", str(out)], check=True)
         dims = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", str(out)], capture_output=True, text=True).stdout
         print(f"  photo-{i}: {' '.join(l.split()[-1] for l in dims.splitlines()[1:])}")
 

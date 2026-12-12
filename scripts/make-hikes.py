@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent / "hikes"))
-from common import HIKES, REGIONS, TODAY  # noqa: E402
+from common import AREAS, HIKES, REGIONS, TODAY  # noqa: E402
 import footer as site_footer  # noqa: E402
 
 SITE = "https://arpente.app"
@@ -140,12 +140,14 @@ def card(lang, hid, up, c):
 
 
 def others(hid):
-    """Three more outings of the same region, then one from the other."""
-    region = HIKES[hid]["region"]
-    same = [k for k, h in HIKES.items() if h["region"] == region]
-    other = [k for k, h in HIKES.items() if h["region"] != region]
-    i = same.index(hid)
-    picks = [same[(i + k) % len(same)] for k in range(1, 4) if same[(i + k) % len(same)] != hid]
+    """Three more outings, from the same area first, then the same region; then one from the other region."""
+    h = HIKES[hid]
+    area = [k for k, o in HIKES.items() if o.get("area") == h.get("area") and k != hid]
+    region = [k for k, o in HIKES.items() if o["region"] == h["region"] and k != hid and k not in area]
+    other = [k for k, o in HIKES.items() if o["region"] != h["region"]]
+    same = area + region
+    i = list(HIKES).index(hid)
+    picks = (same[i % len(same):] + same[:i % len(same)])[:3] if len(area) < 3 else area[:3]
     return picks + [other[i % len(other)]]
 
 
@@ -179,7 +181,8 @@ def hike_page(lang, hid, c):
     hub = hub_path(lang, h["region"])
     region_t = c.REGIONS[h["region"]]
     title = f"{t['title']} — Arpente"
-    images = [f"{SITE}/assets/hikes/{hid}/photo-{i}.webp" for i in (1, 2, 3)]
+    n = len(h["photos"])
+    images = [f"{SITE}/assets/hikes/{hid}/photo-{i}.webp" for i in range(1, n + 1)]
     place = {"@type": "TouristAttraction", "@id": f"{url}#place", "name": t["name"], "description": t["description"],
              "image": images, "geo": {"@type": "GeoCoordinates", "latitude": h["geo"][0], "longitude": h["geo"][1]},
              "containedInPlace": {"@type": "Place", "name": h["park"]}, "isAccessibleForFree": h["free"],
@@ -195,9 +198,9 @@ def hike_page(lang, hid, c):
             {"@type": "ListItem", "position": 3, "name": t["name"], "item": url}]},
         WEBSITE, ORGANIZATION,
     ]
-    for i in (1, 2, 3):
+    for i in range(1, n + 1):
         photo_size(hid, i)
-    p1, p2, p3 = h["photos"]
+    p1 = h["photos"][0]
     kinds = {l["kind"] for l in h.get("labels", [])}
     legend = f'<span class="lg-start">{ui["lg_start"]}</span>'
     legend += f'<span class="lg-peak">{ui["lg_peak"]}</span>' if "peak" in kinds else ""
@@ -209,7 +212,9 @@ def hike_page(lang, hid, c):
     gallery = "\n".join(
         f'        <figure><img src="{up}assets/hikes/{hid}/photo-{i}.webp" width="{ph["size"][0]}" height="{ph["size"][1]}" '
         f'alt="{e(alt)}" loading="lazy" decoding="async"><figcaption>{credit(ph, c)}</figcaption></figure>'
-        for i, ph, alt in ((2, p2, t["alts"][1]), (3, p3, t["alts"][2])))
+        for i, ph, alt in zip(range(2, n + 1), h["photos"][1:], t["alts"][1:]))
+    photos_section = (f"      <h2>{e(ui['photos'])}</h2>\n      <div class=\"gallery\">\n{gallery}\n      </div>\n\n"
+                      if n > 1 else "")
     return head(lang, here, title, t["description"], images[0], ld, alternates) + f"""<body>
   <a class="skip" href="#main">{e(ui['skip'])}</a>
   <main id="main" class="with-promo">
@@ -246,12 +251,7 @@ def hike_page(lang, hid, c):
 {tips}
       </ul>
 
-      <h2>{e(ui['photos'])}</h2>
-      <div class="gallery">
-{gallery}
-      </div>
-
-      <h2>{e(ui['others'])}</h2>
+{photos_section}      <h2>{e(ui['others'])}</h2>
       <ul class="hike-cards">
 {other_cards(lang, hid, up, c)}
       </ul>
@@ -281,9 +281,17 @@ def hub_page(lang, region, c):
             {"@type": "ListItem", "position": 2, "name": rt["crumb"], "item": url}]},
         WEBSITE, ORGANIZATION,
     ]
-    ids = [k for k, h in HIKES.items() if h["region"] == region]
-    cards = "\n".join(card(lang, k, up, c) for k in ids)
-    sections = "\n\n".join(f"      <h2>{e(c.HIKES[k]['hub_h2'])}</h2>\n      <p>{e(c.HIKES[k]['hub_p'])}</p>" for k in ids)
+    groups = []
+    for area in AREAS[region]:
+        ids = [k for k, h in HIKES.items() if h["region"] == region and h["area"] == area]
+        if not ids:
+            continue
+        cards = "\n".join(card(lang, k, up, c) for k in ids)
+        texts = "\n".join(f"      <h3>{e(c.HIKES[k]['hub_h2'])}</h3>\n      <p>{e(c.HIKES[k]['hub_p'])}</p>" for k in ids)
+        groups.append(f'      <h2 id="{area}">{e(c.AREA_NAMES[area])}</h2>\n      <ul class="hike-cards">\n{cards}\n      </ul>\n{texts}')
+    sections = "\n\n".join(groups)
+    toc = " · ".join(f'<a href="#{a}">{e(c.AREA_NAMES[a])}</a>' for a in AREAS[region]
+                     if any(h["region"] == region and h["area"] == a for h in HIKES.values()))
     paras = "\n".join(f"      <p>{p.format(up=up)}</p>" for p in rt["keep"])
     guides = "\n".join(f'        <li><span class="name"><a href="{up}{p}">{e(name)}</a></span><p>{e(blurb)}</p></li>'
                        for p, name, blurb in c.GUIDES if p != here)
@@ -302,10 +310,7 @@ def hub_page(lang, region, c):
 
       <p class="lede">{rt['lede'].format(up=up)}</p>
 
-      <h2>{e(ui['cards'])}</h2>
-      <ul class="hike-cards">
-{cards}
-      </ul>
+      <p class="areas">{toc}</p>
 
 {sections}
 
