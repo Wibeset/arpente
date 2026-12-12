@@ -15,7 +15,7 @@ REGIONS = {
 # The hubs group their hikes by area, in this order; a hike's "area" is one of these keys.
 AREAS = {
     "quebec": ["gaspesie", "charlevoix", "saguenay", "quebec-city", "south"],
-    "canada": ["rockies", "bc", "ontario", "atlantic"],
+    "canada": ["rockies", "bc", "prairies", "ontario", "atlantic"],
 }
 
 BY_SA_4 = ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0")
@@ -815,6 +815,97 @@ HIKES = {
             photo("Top view of Killarney from the Crack terminus JQ6DCcUfBgA.jpg", "Jason Wong", BY_SA_4),
             photo("The crack.jpg", "Mrspaceweb", BY_SA_4),
             photo("Killarney Provincial Park-The Crack Trail-The Crack-Crevice-Ontario-20211009.jpg", "Mhsheikholeslami", BY_SA_4),
+        ],
+    },
+
+    # Saskatchewan, Manitoba, New Brunswick, Prince Edward Island: Parks Canada trail pages (fetched December 2026).
+    "seventymile": {
+        # parks.canada.ca Grasslands, 70 Mile Butte trail page (modified Sept. 2023) and 2024 trail guide: 2 km loop,
+        # 1 to 2 h, difficult; branches from the Eagle Butte Trail; "well-graded with short, steep sections and
+        # switch-backs"; muddy after rain. Parks Canada prairie hikes article: 4.1 km (from the parking, with the
+        # Eagle Butte approach; OSM about 3.9 km), 1.5 h. No official elevation gain (SRTM: about 823 m at the
+        # trailhead, 918 m on top). Rattlesnakes, bison at 100 m, 4 L of water a day, little cell service; daily
+        # admission; dogs on leash. Conditions report, Dec. 3, 2026: variable winter conditions.
+        "region": "canada", "area": "prairies", "slug": "70-mile-butte", "published": TODAY, "loop": True, "pad": 170,
+        "park": "Grasslands National Park", "province": "SK", "free": False, "geo": (49.19629, -107.65186),
+        "route": [(49.20414, -107.66529), (49.20232, -107.66205), (49.20079, -107.66014), (49.19943, -107.65701),
+                  (49.19844, -107.65018), (49.19629, -107.65186), (49.19587, -107.65590), (49.19943, -107.65701),
+                  (49.20079, -107.66014), (49.20232, -107.66205), (49.20414, -107.66529)],
+        "labels": [
+            {"kind": "peak", "name": "70 Mile Butte", "lat": 49.19629, "lon": -107.65186},
+            {"kind": "poi", "name": "Eagle Butte trailhead", "lat": 49.20414, "lon": -107.66529},
+            {"kind": "water", "name": "Frenchman River", "lat": 49.18690, "lon": -107.67126, "fit": False},
+        ],
+        "photos": [
+            photo("Hills of Grasslands National Park.jpg", "Hirgax", BY_SA_4),
+            photo("Slopes of Grasslands National Park.jpg", "Hirgax", BY_SA_4),
+            photo("Butte in Grasslands National Park.jpg", "Hirgax", BY_SA_4),
+        ],
+    },
+    "gorgecreek": {
+        # parks.canada.ca Riding Mountain summer trail guide: Gorge Creek, difficult, 6.4 km; "not a loop and
+        # without connections to other trails"; most people leave a car at Birches, at the base of the escarpment,
+        # and walk uphill first; no bikes. Parks Canada "best hiking in the Canadian Prairies" (June 2026): 6.4 km
+        # one way, 2 h. The 2026 visitor guide and OSM give 5.5 km one way. No official elevation gain (Copernicus
+        # DEM: 448 m at Birches, about 700 m at Dead Ox). Bears: bear spray; ticks April to November; dogs on leash.
+        "region": "canada", "area": "prairies", "slug": "gorge-creek", "published": TODAY,
+        "park": "Riding Mountain National Park", "province": "MB", "free": False, "geo": (50.67343, -99.62124),
+        "route": [(50.68368, -99.56051), (50.68221, -99.57021), (50.67926, -99.58043), (50.67659, -99.59105),
+                  (50.67438, -99.60086), (50.67507, -99.61204), (50.67343, -99.62124)],
+        "labels": [
+            {"kind": "poi", "name": "Birches", "lat": 50.68367, "lon": -99.55977, "side": "end"},
+            {"kind": "poi", "name": "Dead Ox", "lat": 50.67314, "lon": -99.62152},
+            {"kind": "view", "name": "Viewpoint", "lat": 50.67872, "lon": -99.58331, "label": False},
+            {"kind": "water", "name": "McKinnon Lake", "lat": 50.66647, "lon": -99.63895, "fit": False},
+        ],
+        "photos": [
+            photo("Escarpment to prairie sea - RMNP.jpg", "Krazytea", BY_SA_4),
+            photo("Gorge Creek trail RMNP.jpg", "Krazytea", BY_SA_4),
+            dict(photo("Overlooking farmland from the Manitoba Escarpment in Riding Mountain National Park in Manitoba, Canada. (37638852151).jpg", "Rob Swystun", BY_2), crop=3 / 2),
+        ],
+    },
+    "dickson": {
+        # parks.canada.ca Fundy, Dickson Falls trail page (modified Aug. 2025): 1.5 km loop, 30 min (the trail list
+        # says 30 to 45 min), moderate (some elevation gain with short steep sections); boardwalk and stairs,
+        # tumbling cascades; "the most popular trail in the park". No official elevation gain. Starts at the
+        # lookout on Point Wolfe Road (OSM). Trail condition report: closed for the season, Dec. 10, 2026. Park open
+        # year-round; daily admission; dogs on leash on the trails. OSM long loop about 1.4 km.
+        "region": "canada", "area": "atlantic", "slug": "dickson-falls", "published": TODAY, "loop": True, "pad": 170,
+        "park": "Fundy National Park", "province": "NB", "free": False, "geo": (45.58539, -64.97262),
+        "route": [(45.58708, -64.97403), (45.58670, -64.97301), (45.58609, -64.97155), (45.58537, -64.97272),
+                  (45.58470, -64.97311), (45.58438, -64.97404), (45.58625, -64.97500), (45.58708, -64.97403)],
+        "labels": [
+            {"kind": "view", "name": "Dickson Falls", "lat": 45.58539, "lon": -64.97262},
+            {"kind": "view", "name": "Lookout", "lat": 45.58712, "lon": -64.97381},
+            {"kind": "poi", "name": "Hells Kitchen", "lat": 45.58679, "lon": -64.97184, "fit": False},
+        ],
+        "photos": [
+            photo("Fundy National Park of Canada 10.jpg", "Danielle Langlois", BY_SA_3),
+            dict(photo("Dickson Falls Trailhead Lookout - Fundy National Park, New Brunswick (38488845580).jpg", "James Mann", BY_2), crop=16 / 9),
+            photo("Fundy National Park of Canada 9.jpg", "Danielle Langlois", BY_SA_3),
+        ],
+    },
+    "greenwich": {
+        # parks.canada.ca PEI National Park, Greenwich Dunes trail page (modified Feb. 2024): 4.6 km, moderate;
+        # packed gravel, flat with gently rolling sections, stairs and steep sections over the dune. The trail page
+        # says "one way", but the trail list and the 2024 brochure say return, and the OSM trail is 2.2 km one
+        # way: 4.6 km return. No official time or elevation gain. Trailhead 61 Greenwich Road (Route 313).
+        # Greenwich trails May 15 - Sept. 30, not maintained Thanksgiving to Victoria Day; road and parking work
+        # from Oct. 19 to about Dec. 2026. Dogs on 3 m leash on trails, banned from beaches April 1 - Oct. 15.
+        "region": "canada", "area": "atlantic", "slug": "greenwich-dunes", "published": TODAY,
+        "park": "Prince Edward Island National Park", "province": "PE", "free": False, "geo": (46.44918, -62.71409),
+        "route": [(46.44349, -62.69409), (46.44201, -62.69473), (46.44290, -62.69947), (46.44369, -62.70666),
+                  (46.44536, -62.70731), (46.44767, -62.70882), (46.44821, -62.71155), (46.44918, -62.71409)],
+        "labels": [
+            {"kind": "poi", "name": "Floating boardwalk", "lat": 46.44767, "lon": -62.70882},
+            {"kind": "poi", "name": "Parabolic dunes", "lat": 46.44960, "lon": -62.71550},
+            {"kind": "water", "name": "Gulf of St. Lawrence", "lat": 46.45300, "lon": -62.71500, "fit": False},
+            {"kind": "water", "name": "St. Peters Bay", "lat": 46.43700, "lon": -62.71000, "fit": False},
+        ],
+        "photos": [
+            photo("Winding boardwalk, Greenwich Dunes Trail, PEI (7909217210).jpg", "Larry from Charlottetown", BY_2),
+            photo("Greenwich Dunes Trail, PEI (7606865444).jpg", "Larry from Charlottetown", BY_2),
+            photo("Greenwich Dunes, PEI (14421827142).jpg", "Larry from Charlottetown", BY_2),
         ],
     },
 }

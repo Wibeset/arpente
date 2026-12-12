@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://arpente.app/canada-hikes/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/"/>
@@ -442,7 +442,7 @@
   </url>
   <url>
     <loc>https://arpente.app/fr/randonnees-canada/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/"/>
@@ -450,7 +450,7 @@
   </url>
   <url>
     <loc>https://arpente.app/es/rutas-canada/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/"/>
@@ -1391,6 +1391,102 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/the-crack-killarney/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/the-crack-killarney/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/the-crack-killarney/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/70-mile-butte/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/70-mile-butte/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/70-mile-butte/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/70-mile-butte/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/70-mile-butte/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/70-mile-butte/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/70-mile-butte/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/gorge-creek/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/gorge-creek/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/gorge-creek/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/gorge-creek/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/gorge-creek/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/gorge-creek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/gorge-creek/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/dickson-falls/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/dickson-falls/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/dickson-falls/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/dickson-falls/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/dickson-falls/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/dickson-falls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/dickson-falls/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/canada-hikes/greenwich-dunes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/greenwich-dunes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/fr/randonnees-canada/greenwich-dunes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/greenwich-dunes/"/>
+  </url>
+  <url>
+    <loc>https://arpente.app/es/rutas-canada/greenwich-dunes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://arpente.app/canada-hikes/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://arpente.app/fr/randonnees-canada/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://arpente.app/es/rutas-canada/greenwich-dunes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://arpente.app/canada-hikes/greenwich-dunes/"/>
   </url>
   <url>
     <loc>https://arpente.app/montreal-walks/</loc>
