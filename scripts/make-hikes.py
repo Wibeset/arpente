@@ -20,8 +20,11 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent / "hikes"))
 from common import AREAS, HIKES, REGIONS, TODAY  # noqa: E402
 import footer as site_footer  # noqa: E402
+import modified  # noqa: E402
 
 SITE = "https://arpente.app"
+# The official page behind each trail's figures (park operator), with a label per language.
+SOURCES = json.loads((Path(__file__).parent / "hikes" / "sources.json").read_text())
 LANGS = ["en", "fr", "es"]
 LOCALE = {"en": "en_CA", "fr": "fr_CA", "es": "es_ES"}
 LANG_NAME = {"en": "English", "fr": "Français", "es": "Español"}
@@ -131,10 +134,34 @@ def photo_size(hid, i):
     return ph["size"]
 
 
+# Where each photo shows, for the browser to pick the narrowest copy that is sharp enough.
+SIZES = {"card": "(max-width: 600px) calc(100vw - 48px), 260px",
+         "hero": "(min-width: 900px) 794px, calc(100vw - 48px)",
+         "gallery": "(max-width: 600px) calc(100vw - 48px), 390px"}
+
+
+def srcset(up, hid, i, where):
+    base = f"{up}assets/hikes/{hid}/photo-{i}"
+    return (f'src="{base}.webp" srcset="{base}-480.webp 480w, {base}-800.webp 800w, {base}.webp 1200w" '
+            f'sizes="{SIZES[where]}"')
+
+
+def source_url(lang, hid):
+    s = SOURCES[hid]
+    return s.get(f"url_{lang}") or s["url"]
+
+
+def source_line(lang, hid, ui):
+    """The park's own page for the figures in the table, so a reader (or an answer engine) can check them."""
+    s = SOURCES[hid]
+    return (f'      <p class="source">{e(ui["source"])} <a href="{source_url(lang, hid)}" rel="noopener">'
+            f'{e(s["label_" + lang])}</a></p>\n')
+
+
 def card(lang, hid, up, c):
     h, t = HIKES[hid], c.HIKES[hid]
     w, hh = photo_size(hid, 1)
-    return (f'        <li class="hike-card"><a href="{up}{hike_path(lang, hid)}"><img src="{up}assets/hikes/{hid}/photo-1.webp" '
+    return (f'        <li class="hike-card"><a href="{up}{hike_path(lang, hid)}"><img {srcset(up, hid, 1, "card")} '
             f'width="{w}" height="{hh}" alt="" loading="lazy" decoding="async"><span class="hike-name">{e(t["name"])}</span>'
             f'<span class="hike-facts">{e(t["card"])}</span></a></li>')
 
@@ -180,7 +207,9 @@ def hike_page(lang, hid, c):
     alternates = {l: hike_path(l, hid) for l in LANGS}
     hub = hub_path(lang, h["region"])
     region_t = c.REGIONS[h["region"]]
-    title = f"{t['title']} — Arpente"
+    changed = modified.date(here, {"hike": h, "text": c.HIKES[hid], "km": km(lang, hid), "source": SOURCES[hid]})
+    updated = ui["updated"].format(date=modified.label(lang, changed))
+    title = site_footer.branded(t['title'])
     n = len(h["photos"])
     images = [f"{SITE}/assets/hikes/{hid}/photo-{i}.webp" for i in range(1, n + 1)]
     place = {"@type": "TouristAttraction", "@id": f"{url}#place", "name": t["name"], "description": t["description"],
@@ -189,8 +218,9 @@ def hike_page(lang, hid, c):
              "publicAccess": True, "address": {"@type": "PostalAddress", "addressRegion": h["province"], "addressCountry": "CA"}}
     ld = [
         {"@type": "WebPage", "@id": url, "url": url, "name": title, "description": t["description"], "inLanguage": lang,
-         "dateModified": TODAY, "isPartOf": {"@id": f"{SITE}/#website"}, "primaryImageOfPage": images[0],
-         "about": {"@id": f"{url}#place"}, "datePublished": h["published"]},
+         "dateModified": changed, "isPartOf": {"@id": f"{SITE}/#website"}, "primaryImageOfPage": images[0],
+         "about": {"@id": f"{url}#place"}, "datePublished": h["published"],
+         "isBasedOn": source_url(lang, hid)},
         place,
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Arpente", "item": f"{SITE}/{c.HOME}"},
@@ -210,7 +240,7 @@ def hike_page(lang, hid, c):
     trail = "\n".join(f"      <p>{e(p)}</p>" for p in t["trail"])
     tips = "\n".join(f"        <li><strong>{e(s)}</strong> {e(x)}</li>" for s, x in t["tips"])
     gallery = "\n".join(
-        f'        <figure><img src="{up}assets/hikes/{hid}/photo-{i}.webp" width="{ph["size"][0]}" height="{ph["size"][1]}" '
+        f'        <figure><img {srcset(up, hid, i, "gallery")} width="{ph["size"][0]}" height="{ph["size"][1]}" '
         f'alt="{e(alt)}" loading="lazy" decoding="async"><figcaption>{credit(ph, c)}</figcaption></figure>'
         for i, ph, alt in zip(range(2, n + 1), h["photos"][1:], t["alts"][1:]))
     photos_section = (f"      <h2>{e(ui['photos'])}</h2>\n      <div class=\"gallery\">\n{gallery}\n      </div>\n\n"
@@ -221,22 +251,22 @@ def hike_page(lang, hid, c):
     <article class="legal hike">
       <nav class="breadcrumb" aria-label="{e(ui['breadcrumb'])}">
         <ol>
-          <li><a href="{up}{c.HOME}"><img src="{up}assets/icon.png" width="20" height="20" alt="">Arpente</a></li>
+          <li><a href="{up}{c.HOME}"><img src="{up}assets/icon.svg" width="20" height="20" alt="">Arpente</a></li>
           <li><a href="{up}{hub}">{e(region_t['crumb'])}</a></li>
           <li aria-current="page">{e(t['name'])}</li>
         </ol>
       </nav>
       <h1>{e(t['h1'])}</h1>
-      <p class="updated">{e(ui['updated'])}</p>
+      <p class="updated">{e(updated)}</p>
 
       <p class="lede">{e(t['lede'])}</p>
-
-      <figure class="hero-photo"><img src="{up}assets/hikes/{hid}/photo-1.webp" width="{p1['size'][0]}" height="{p1['size'][1]}" alt="{e(t['alts'][0])}" fetchpriority="high" decoding="async"><figcaption>{credit(p1, c)}</figcaption></figure>
+{site_footer.get_app(lang)}
+      <figure class="hero-photo"><img {srcset(up, hid, 1, "hero")} width="{p1['size'][0]}" height="{p1['size'][1]}" alt="{e(t['alts'][0])}" fetchpriority="high" decoding="async"><figcaption>{credit(p1, c)}</figcaption></figure>
 
       <dl class="facts">
 {facts}
       </dl>
-
+{source_line(lang, hid, ui)}
       <h2>{e(ui['map'])}</h2>
       <figure class="map"><img src="{up}assets/hikes/{hid}/map.svg" width="1200" height="800" alt="{e(t['map'])}" loading="lazy" decoding="async"><figcaption><span class="legend">{legend}</span> {e(t['map'])}</figcaption></figure>
 
@@ -271,11 +301,22 @@ def hub_page(lang, region, c):
     up = "../" * here.count("/")
     url = f"{SITE}/{here}"
     alternates = {l: hub_path(l, region) for l in LANGS}
-    title = f"{rt['title']} — Arpente"
+    title = site_footer.branded(rt['title'])
+    listed = [k for a in AREAS[region] for k, h in HIKES.items() if h["region"] == region and h["area"] == a]
+    changed = modified.date(here, {"region": rt, "hikes": [[k, c.HIKES[k]["name"], c.HIKES[k]["hub_h2"],
+                                                           c.HIKES[k]["hub_p"]] for k in listed]})
+    updated = ui["updated"].format(date=modified.label(lang, changed))
     ld = [
         {"@type": "WebPage", "@id": url, "url": url, "name": title, "description": rt["description"], "inLanguage": lang,
-         "dateModified": TODAY, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/#app"},
-         "datePublished": REGIONS[region]["published"]},
+         "dateModified": changed, "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": site_footer.app_id(lang)},
+         "datePublished": REGIONS[region]["published"], "mainEntity": {"@id": f"{url}#list"}},
+        {"@type": "ItemList", "@id": f"{url}#list", "name": rt["title"],
+         "itemListOrder": "https://schema.org/ItemListUnordered",
+         "numberOfItems": len(listed),
+         "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": c.HIKES[k]["name"], "url": f"{SITE}/{hike_path(lang, k)}"}
+             for i, k in enumerate(listed)]},
+        site_footer.app_stub(lang),
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Arpente", "item": f"{SITE}/{c.HOME}"},
             {"@type": "ListItem", "position": 2, "name": rt["crumb"], "item": url}]},
@@ -301,15 +342,15 @@ def hub_page(lang, region, c):
     <article class="legal">
       <nav class="breadcrumb" aria-label="{e(ui['breadcrumb'])}">
         <ol>
-          <li><a href="{up}{c.HOME}"><img src="{up}assets/icon.png" width="20" height="20" alt="">Arpente</a></li>
+          <li><a href="{up}{c.HOME}"><img src="{up}assets/icon.svg" width="20" height="20" alt="">Arpente</a></li>
           <li aria-current="page">{e(rt['crumb'])}</li>
         </ol>
       </nav>
       <h1>{e(rt['h1'])}</h1>
-      <p class="updated">{e(ui['updated'])}</p>
+      <p class="updated">{e(updated)}</p>
 
       <p class="lede">{rt['lede'].format(up=up)}</p>
-
+{site_footer.get_app(lang)}
       <p class="areas">{toc}</p>
 
 {sections}
@@ -362,7 +403,7 @@ def update_sitemap():
         links = "".join(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{SITE}/{p[l]}"/>\n' for l in LANGS)
         links += f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/{p["en"]}"/>\n'
         for l in LANGS:
-            new += f"  <url>\n    <loc>{SITE}/{p[l]}</loc>\n    <lastmod>{TODAY}</lastmod>\n{links}  </url>\n"
+            new += f"  <url>\n    <loc>{SITE}/{p[l]}</loc>\n    <lastmod>{modified.page_date(ROOT / p[l] / "index.html")}</lastmod>\n{links}  </url>\n"
     at = first if first is not None else text.index("</urlset>")
     file.write_text(text[:at] + new + text[at:])
 
@@ -408,6 +449,7 @@ def main():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(typo(lang, hike_page(lang, hid, c)))
             print("wrote", out.relative_to(ROOT))
+    modified.save()
     update_sitemap()
     update_llms(contents)
     print("updated sitemap.xml and llms.txt")

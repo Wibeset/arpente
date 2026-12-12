@@ -44,6 +44,20 @@ BRouter sur les données OpenStreetMap (© contributeurs OpenStreetMap, ODbL), a
 Wikimedia Commons, sous licence libre, avec le crédit sous chacune : garder ces crédits. Les comparatifs datent de
 novembre 2026 : à revoir.
 
+Quelques règles posées par l’audit SEO de décembre 2026 :
+
+- **Titres** : 60 caractères au plus. `footer.branded()` n’ajoute « — Arpente » que s’il tient dans la limite.
+- **Dates** : `scripts/modified.py` garde une empreinte du contenu de chaque page générée dans `modified.json`. La date
+  « Mis à jour », le `dateModified` et le `lastmod` du sitemap ne bougent que si le contenu de la page change, pas
+  pour un changement de gabarit ou de pied de page. Committer `modified.json` avec les pages.
+- **Sources** : `scripts/hikes/sources.json` donne la page officielle (parc) derrière les chiffres de chaque fiche,
+  affichée sous le tableau et déclarée en `isBasedOn`. Une nouvelle fiche doit y avoir son entrée.
+- **App en JSON-LD** : une entité par langue (`/#app`, `/fr/#app`, `/es/#app`), définie en entier sur l’accueil ; les
+  pages qui en parlent incluent `footer.app_stub()`.
+- **Images** : chaque photo a des copies `photo-N-480.webp` et `photo-N-800.webp` servies par `srcset` ; les cartes
+  sont simplifiées (Douglas-Peucker, coordonnées relatives, une seule `path` par type de trait).
+- **Bouton App Store** sous l’intro (`footer.get_app()`), masqué sur grand écran quand la carte promo est à côté.
+
 ## Au quotidien
 
 - **Styles** : modifier `assets/style.css`, puis `scripts/build-css.sh` pour produire `style.min.css`,

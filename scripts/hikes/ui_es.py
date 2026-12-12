@@ -4,7 +4,8 @@ MONTREAL_HUB = "es/paseos-montreal/"
 UI = {
     "skip": "Ir al contenido",
     "breadcrumb": "Ruta de navegación",
-    "updated": "Actualizado el 11 de diciembre de 2026",
+    "updated": "Actualizado el {date}",
+    "source": "Fuente:",
     "photo": "Foto: ",
     "facts": ["Distancia", "Desnivel", "Duración", "Dificultad", "Salida", "Temporada"],
     "map": "Mapa",

@@ -102,7 +102,7 @@ HIKES.update({
     },
     "laroche": {
         "name": "La Roche",
-        "title": "La Roche Trail, Mont-Tremblant: Hike to the Lac Monroe Lookout",
+        "title": "La Roche Trail, Mont-Tremblant: Lac Monroe Lookout Hike",
         "description": "Hiking La Roche in Parc national du Mont-Tremblant: 5.4 km return to a lookout over Lac Monroe, about 250 m of climbing. Map, profile, photos and tips.",
         "h1": "La Roche, the lookout over Lac Monroe",
         "lede": "A short climb in the maple forest of Mont-Tremblant to a rock ledge above Lac Monroe and its islands. In autumn, one of the most colourful views in the Laurentians.",
@@ -366,7 +366,7 @@ HIKES.update({
     },
     "geant": {
         "name": "Point de vue du Géant",
-        "title": "Les Caps Trail to the Géant Lookout, Saguenay Fjord: Hike and Map",
+        "title": "Les Caps Trail to the Géant Lookout, Saguenay Fjord",
         "description": "Hiking Les Caps to the Géant lookout in Parc national du Fjord-du-Saguenay: 10.2 km return, 340 m of climbing above Baie Éternité. Map and tips.",
         "h1": "The Géant lookout, above Baie Éternité",
         "lede": "On the other side of Baie Éternité from the Sentier de la Statue, a quiet climb through mature forest to a lookout high above the bay, on the flanks of Cap Éternité.",
@@ -390,7 +390,7 @@ HIKES.update({
     },
     "beluga": {
         "name": "La Halte du Béluga",
-        "title": "Halte du Béluga Trail, Saguenay Fjord: Easy Hike to See Belugas",
+        "title": "Halte du Béluga Trail, Saguenay Fjord: Beluga Watching Hike",
         "description": "Hiking to La Halte du Béluga in Parc national du Fjord-du-Saguenay: 6 km return, 30 m of climbing, to watch belugas from shore. Map, photos and tips.",
         "h1": "La Halte du Béluga, waiting for the white whales",
         "lede": "An easy walk along Baie Sainte-Marguerite to a lookout over the fjord, one of the best places to see St. Lawrence belugas from shore, in July and August.",
@@ -414,7 +414,7 @@ HIKES.update({
     },
     "blanche": {
         "name": "Montagne Blanche",
-        "title": "Montagne Blanche, Saguenay Fjord: Hike by the Sentier des Chutes",
+        "title": "Montagne Blanche Hike, Saguenay Fjord: Trail and Map",
         "description": "Hiking the Montagne Blanche in Parc national du Fjord-du-Saguenay: 13.8 km return, 550 m of climbing, to a bare summit over the fjord. Map and tips.",
         "h1": "Montagne Blanche, a bare summit over the fjord",
         "lede": "From L’Anse-Saint-Jean, a long climb past waterfalls to the highest summit you can reach in the park: a dome of bare rock with a 360° view over the Saguenay Fjord.",
@@ -510,7 +510,7 @@ HIKES.update({
     },
     "johnston": {
         "name": "Johnston Canyon",
-        "title": "Johnston Canyon to the Upper Falls, Banff: Trail, Map and Tips",
+        "title": "Johnston Canyon to the Upper Falls, Banff: Trail and Map",
         "description": "Hiking Johnston Canyon to the Upper Falls in Banff National Park: 4.8 km return, 215 m of climbing, on catwalks over the creek. Map, photos and tips.",
         "h1": "Johnston Canyon, catwalks to the Upper Falls",
         "lede": "On the Bow Valley Parkway, a paved path and steel catwalks bolted to the cliffs follow Johnston Creek through a narrow limestone canyon, past the Lower Falls to the 30 m drop of the Upper Falls.",
@@ -582,7 +582,7 @@ HIKES.update({
     },
     "sixglaciers": {
         "name": "Plain of Six Glaciers",
-        "title": "Plain of Six Glaciers Tea House Hike, Lake Louise: Map and Tips",
+        "title": "Plain of Six Glaciers Tea House Hike, Lake Louise",
         "description": "Hiking from Lake Louise to the Plain of Six Glaciers tea house in Banff National Park: 11.8 km return, 595 m of climbing. Map, profile, photos and tips.",
         "h1": "Plain of Six Glaciers, to the foot of Mount Victoria",
         "lede": "From the shore of Lake Louise, a trail follows the lake to its far end, then climbs along the moraines of the Victoria Glacier to a tea house in the trees and a view of the glaciers that feed the lake.",
@@ -630,7 +630,7 @@ HIKES.update({
     },
     "chief": {
         "name": "Stawamus Chief",
-        "title": "Stawamus Chief Hike to the Second Peak, Squamish: Trail and Map",
+        "title": "Stawamus Chief Hike to the Second Peak, Squamish",
         "description": "Hiking the Stawamus Chief to the Second Peak in Squamish: 1.7 km each way, 590 m of climbing on stairs, chains and ladders. Map, profile, photos and tips.",
         "h1": "The Stawamus Chief, a granite dome above Howe Sound",
         "lede": "Above Squamish, a short and relentless climb up the back of one of the largest granite monoliths in the world, to bare summits that look down on Howe Sound and the Squamish valley.",
@@ -702,7 +702,7 @@ HIKES.update({
     },
     "crack": {
         "name": "The Crack",
-        "title": "The Crack Hike, Killarney Provincial Park: Trail, Map and Tips",
+        "title": "The Crack Hike, Killarney Provincial Park: Trail and Map",
         "description": "Hiking The Crack in Killarney Provincial Park: 6 km return by Ontario Parks, about 4 h, through a boulder cleft to a white quartzite ridge. Map and tips.",
         "h1": "The Crack, a cleft in the white hills of Killarney",
         "lede": "In the La Cloche Mountains, the hardest trail in Killarney climbs through a cleft full of boulders to a ridge of white quartzite, above a land of blue lakes and pines painted by the Group of Seven.",
@@ -726,7 +726,7 @@ HIKES.update({
     },
     "capgaspe": {
         "name": "Cap Gaspé",
-        "title": "Cap Gaspé Lighthouse Hike, Forillon: Les Graves Trail and Map",
+        "title": "Cap Gaspé Lighthouse Hike, Forillon: Les Graves Trail",
         "description": "Hiking Les Graves to the Cap-Gaspé lighthouse in Forillon National Park: 8 km return, 310 m of climbing, above coves and cliffs. Map and tips.",
         "h1": "Cap Gaspé, Land’s End of Forillon",
         "lede": "At the very tip of the Forillon peninsula, a coastal trail above pebble coves leads to a lighthouse on a 95 m cliff, then down to the rocks known as Land’s End.",
@@ -776,7 +776,7 @@ HIKES.update({
 
     "xalibu": {
         "name": "Mont Xalibu",
-        "title": "Mont Xalibu Hike, Parc national de la Gaspésie: Trail and Map",
+        "title": "Mont Xalibu Hike, Parc de la Gaspésie: Trail and Map",
         "description": "Hiking Mont Xalibu in Parc national de la Gaspésie: 10.6 km return from Lac aux Américains, 540 m of climbing, to a scree summit. Map and tips.",
         "h1": "Mont Xalibu, above the cirque of Lac aux Américains",
         "lede": "In the McGerrigle Mountains, a steep forest climb from a glacial lake to a bare summit of broken rock at about 1,140 m, looking over the Chic-Chocs and down into the cirque you started from.",
@@ -851,7 +851,7 @@ HIKES.update({
 
     "bonaventure": {
         "name": "Île Bonaventure, Les Colonies",
-        "title": "Les Colonies Trail, Île Bonaventure: Hike to the Gannet Colony",
+        "title": "Les Colonies Trail, Île Bonaventure: Gannet Colony Hike",
         "description": "Hiking Les Colonies on Île Bonaventure, off Percé: 6.6 km return, 135 m of climbing, to the northern gannet colony. Boat, map, photos and tips.",
         "h1": "Les Colonies, to the gannets of Île Bonaventure",
         "lede": "Off Percé, a boat ride past the Rocher Percé, then a walk across the island to the cliffs where about 110,000 northern gannets nest: the largest colony in North America, and the most accessible in the world according to Sépaq.",
@@ -876,7 +876,7 @@ HIKES.update({
 
     "sainteanne": {
         "name": "Mont Sainte-Anne, Percé",
-        "title": "Mont Sainte-Anne Hike in Percé: Sentier des Belvédères and Map",
+        "title": "Mont Sainte-Anne Hike in Percé: Trail and Map",
         "description": "Hiking Mont Sainte-Anne above Percé on the Sentier des Belvédères: about 5 km return, about 260 m of climbing, over the Rocher Percé. Map and tips.",
         "h1": "Mont Sainte-Anne, the lookouts above Percé",
         "lede": "Right behind the village, a trail of lookouts climbs Mont Sainte-Anne past the glass platform of the Géoparc to the summit, high above the Rocher Percé, Île Bonaventure and the bay.",
@@ -918,7 +918,7 @@ REGIONS = {
         "crumb": "Hikes in Canada",
         "all": "All hikes in Canada",
         "title": "15 Great Hikes Across Canada for Your Journal",
-        "description": "15 great day hikes across Canada: Banff, Jasper and Kananaskis, Joffre Lakes and the Chief in BC, the Bruce Peninsula and Killarney, Nova Scotia and Newfoundland.",
+        "description": "15 great day hikes across Canada: Banff, Jasper, Kananaskis, Joffre Lakes and the Chief in BC, the Bruce Peninsula, Killarney, Nova Scotia, Newfoundland.",
         "h1": "15 great hikes across Canada",
         "lede": "From the Rockies to Newfoundland, 15 classic day hikes in Canada’s national and provincial parks: glaciers and tea houses, turquoise lakes, granite domes above Howe Sound, the white quartzite of Killarney and the cliffs of Georgian Bay. For Québec, see the <a href=\"{up}quebec-hikes/\">hikes in Québec</a>.",
         "note": "Distances, elevation gain and times are approximate, from park sources (Parks Canada, BC Parks, Alberta Parks, Ontario Parks). Reservations, passes, opening dates and trail conditions change every year: check the park’s website before you go.",

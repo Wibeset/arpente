@@ -100,7 +100,7 @@ HIKES.update({
     },
     "laroche": {
         "name": "La Roche",
-        "title": "Sendero La Roche, Mont-Tremblant: ruta al mirador del lago Monroe",
+        "title": "Sendero La Roche, Mont-Tremblant: mirador del lago Monroe",
         "description": "Ruta del sendero La Roche en el Parque Nacional del Mont-Tremblant: 5,4 km ida y vuelta hasta un mirador sobre el lago Monroe, unos 250 m de desnivel.",
         "h1": "La Roche, el mirador del lago Monroe",
         "lede": "Una subida corta por el bosque de arces del Mont-Tremblant hasta un saliente de roca sobre el lago Monroe y sus islas. En otoño, una de las vistas más coloridas de los Laurentides.",
@@ -316,7 +316,7 @@ HIKES.update({
     },
     "chauve": {
         "name": "Mont Chauve",
-        "title": "Circuito del Mont Chauve, parque del Mont-Orford: ruta y mapa",
+        "title": "Circuito del Mont Chauve, Mont-Orford: ruta y mapa",
         "description": "Ruta circular del Mont Chauve en el Parque Nacional del Mont-Orford: 10,6 km, 310 m de desnivel, hasta una cumbre pelada sobre el lago Stukely.",
         "h1": "El Mont Chauve, sobre el lago Stukely",
         "lede": "En los Cantones del Este, un circuito por el bosque caducifolio del Mont-Orford hasta una cumbre pelada de casi 600 m, con el lago Stukely justo debajo y el Mont Orford al otro lado del valle.",
@@ -364,7 +364,7 @@ HIKES.update({
     },
     "geant": {
         "name": "Mirador del Géant",
-        "title": "Sendero Les Caps al mirador del Géant, fiordo del Saguenay: mapa",
+        "title": "Sendero Les Caps al mirador del Géant, fiordo del Saguenay",
         "description": "Ruta al mirador del Géant por el sendero Les Caps, Parque Nacional del Fjord-du-Saguenay: 10,2 km ida y vuelta, 340 m de desnivel. Mapa y consejos.",
         "h1": "El mirador del Géant, sobre la bahía Éternité",
         "lede": "En el lado de la bahía Éternité opuesto al sendero de la Statue, una subida tranquila por un bosque maduro hasta un mirador muy por encima de la bahía, en las laderas del cabo Éternité.",
@@ -388,7 +388,7 @@ HIKES.update({
     },
     "beluga": {
         "name": "La Halte du Béluga",
-        "title": "Sendero de la Halte du Béluga, fiordo del Saguenay: ver belugas",
+        "title": "Halte du Béluga, fiordo del Saguenay: ruta para ver belugas",
         "description": "Ruta a la Halte du Béluga, Parque Nacional del Fjord-du-Saguenay: 6 km ida y vuelta, 30 m de desnivel, para ver belugas desde la orilla. Mapa y consejos.",
         "h1": "La Halte du Béluga, a la espera de las ballenas blancas",
         "lede": "Un paseo fácil a orillas de la bahía Sainte-Marguerite hasta un mirador sobre el fiordo, uno de los mejores lugares para ver belugas del San Lorenzo desde tierra, en julio y agosto.",
@@ -412,7 +412,7 @@ HIKES.update({
     },
     "blanche": {
         "name": "Montagne Blanche",
-        "title": "Montagne Blanche, fiordo del Saguenay: ruta por el sendero des Chutes",
+        "title": "Montagne Blanche, fiordo del Saguenay: ruta y mapa",
         "description": "Ruta a la Montagne Blanche, Parque Nacional del Fjord-du-Saguenay: 13,8 km ida y vuelta, 550 m de desnivel, hasta una cumbre pelada. Mapa y consejos.",
         "h1": "La Montagne Blanche, una cumbre pelada sobre el fiordo",
         "lede": "Desde L’Anse-Saint-Jean, una larga subida junto a unas cascadas hasta la cumbre más alta accesible del parque: una cúpula de roca desnuda con vista de 360° sobre el fiordo del Saguenay.",
@@ -436,7 +436,7 @@ HIKES.update({
     },
     "hutte": {
         "name": "Pic de la Hutte",
-        "title": "Pic de la Hutte, parque de los Monts-Valin: ruta a la cumbre de 902 m",
+        "title": "Pic de la Hutte, parque de los Monts-Valin: ruta y mapa",
         "description": "Ruta al Pic de la Hutte, Parque Nacional de los Monts-Valin: 16 km ida y vuelta, 670 m de desnivel, de pico en pico al norte del Saguenay. Mapa y consejos.",
         "h1": "El Pic de la Hutte, las cumbres de los montes Valin",
         "lede": "Al norte del Saguenay, una larga subida de pico en pico, por la Tête de Chien y el Grand Corbeau, hasta una cumbre de 902 m donde la vegetación se vuelve nórdica y la vista abarca gran parte de la región.",
@@ -508,7 +508,7 @@ HIKES.update({
     },
     "johnston": {
         "name": "Cañón Johnston",
-        "title": "Cañón Johnston hasta las cataratas superiores, Banff: ruta y mapa",
+        "title": "Cañón Johnston hasta las cataratas superiores, Banff",
         "description": "Ruta por el cañón Johnston hasta las cataratas superiores, Parque Nacional Banff: 4,8 km ida y vuelta, 215 m de desnivel, por pasarelas. Mapa, fotos y consejos.",
         "h1": "Cañón Johnston, por pasarelas hasta las cataratas superiores",
         "lede": "En la Bow Valley Parkway, un camino asfaltado y pasarelas de acero sujetas a las paredes siguen el arroyo Johnston por un estrecho cañón de caliza, desde las cataratas inferiores hasta los 30 m de las superiores.",
@@ -556,7 +556,7 @@ HIKES.update({
     },
     "fivelakes": {
         "name": "Valle de los Cinco Lagos",
-        "title": "Valle de los Cinco Lagos, Jasper: ruta circular, mapa y consejos",
+        "title": "Valle de los Cinco Lagos, Jasper: ruta circular y mapa",
         "description": "Ruta por el Valle de los Cinco Lagos, Parque Nacional Jasper: circuito de 5,4 km junto a cinco lagos verdes y azules, rehecho tras el incendio de 2024. Mapa.",
         "h1": "Valle de los Cinco Lagos, en Jasper",
         "lede": "Al sur de Jasper, un circuito corto une cinco pequeños lagos, cada uno de un tono distinto de jade o azul, en un valle que ardió en 2024 y reabrió en 2026 con un sendero rehecho.",
@@ -580,7 +580,7 @@ HIKES.update({
     },
     "sixglaciers": {
         "name": "Plain of Six Glaciers",
-        "title": "Plain of Six Glaciers y su salón de té, lago Louise: mapa y consejos",
+        "title": "Plain of Six Glaciers y su salón de té, lago Louise",
         "description": "Ruta del lago Louise al salón de té de la Plain of Six Glaciers, Parque Nacional Banff: 11,8 km ida y vuelta, 595 m de desnivel. Mapa, perfil, fotos y consejos.",
         "h1": "Plain of Six Glaciers, al pie del monte Victoria",
         "lede": "Desde la orilla del lago Louise, un sendero recorre el lago hasta el fondo y luego sube por las morrenas del glaciar Victoria hasta un salón de té entre los árboles y una vista de los glaciares que alimentan el lago.",
@@ -604,7 +604,7 @@ HIKES.update({
     },
     "joffre": {
         "name": "Lagos Joffre",
-        "title": "Ruta de los lagos Joffre hasta el lago superior, BC: sendero y mapa",
+        "title": "Ruta de los lagos Joffre, Columbia Británica: sendero y mapa",
         "description": "Ruta de los lagos Joffre hasta el lago superior, cerca de Pemberton: 9,4 km ida y vuelta, 490 m de desnivel, tres lagos glaciares. Mapa, pase y cierres.",
         "h1": "Los lagos Joffre, tres lagos turquesa bajo un glaciar",
         "lede": "Al este de Pemberton, una subida constante por el bosque junto a tres lagos, cada uno más alto y más azul que el anterior, hasta el lago superior, bajo el glaciar Matier. El parque, Pipi7íyekw en lengua lil̓wat, se gestiona con la Nación lil̓wat y los N’Quatqua.",
@@ -628,7 +628,7 @@ HIKES.update({
     },
     "chief": {
         "name": "Stawamus Chief",
-        "title": "Ruta al segundo pico del Stawamus Chief, Squamish: sendero y mapa",
+        "title": "Ruta al segundo pico del Stawamus Chief, Squamish",
         "description": "Ruta al segundo pico del Stawamus Chief, en Squamish: 1,7 km de ida, 590 m de desnivel, con escaleras, cadenas y escalas. Mapa, perfil, fotos y consejos.",
         "h1": "El Stawamus Chief, una cúpula de granito sobre Howe Sound",
         "lede": "Sobre Squamish, una subida corta y sin tregua por la parte trasera de uno de los mayores monolitos de granito del mundo, hasta cumbres desnudas que dominan Howe Sound y el valle del Squamish.",
@@ -676,7 +676,7 @@ HIKES.update({
     },
     "lionshead": {
         "name": "Lion’s Head",
-        "title": "Ruta al mirador de Lion’s Head, península de Bruce: sendero y mapa",
+        "title": "Ruta al mirador de Lion’s Head, península de Bruce",
         "description": "Ruta al mirador de Lion’s Head por el Bruce Trail, península de Bruce: unos 7 km ida y vuelta, sobre los acantilados de la bahía Georgiana. Mapa y consejos.",
         "h1": "Lion’s Head, los acantilados del escarpe del Niágara sobre la bahía Georgiana",
         "lede": "En la península de Bruce, un paseo por el Bruce Trail, en un bosque de tuyas, hasta el borde del escarpe del Niágara, donde acantilados blancos caen al agua turquesa de la bahía Georgiana.",
@@ -724,7 +724,7 @@ HIKES.update({
     },
     "capgaspe": {
         "name": "Cap Gaspé",
-        "title": "Ruta al faro de Cap-Gaspé, Forillon: sendero Les Graves y mapa",
+        "title": "Ruta al faro de Cap-Gaspé, Forillon: sendero Les Graves",
         "description": "Ruta del sendero Les Graves hasta el faro de Cap-Gaspé, Parque Nacional Forillon: 8 km ida y vuelta, 310 m de desnivel. Mapa, fotos y consejos.",
         "h1": "Cap Gaspé, el fin del mundo de Forillon",
         "lede": "En la punta misma de la península de Forillon, un sendero costero sobre calas de guijarros lleva a un faro encaramado en un acantilado de 95 m, y luego baja hasta el famoso «fin del mundo».",
@@ -774,7 +774,7 @@ HIKES.update({
 
     "xalibu": {
         "name": "Mont Xalibu",
-        "title": "Ruta al Mont Xalibu, Parque Nacional de la Gaspésie: sendero y mapa",
+        "title": "Ruta al Mont Xalibu, parque de la Gaspésie: sendero y mapa",
         "description": "Ruta al Mont Xalibu en el Parque Nacional de la Gaspésie: 10,6 km ida y vuelta desde el lago aux Américains, 540 m de desnivel. Mapa y consejos.",
         "h1": "Mont Xalibu, sobre el circo del lago aux Américains",
         "lede": "En los montes McGerrigle, una subida empinada por el bosque desde un lago glaciar hasta una cumbre pelada de piedras rotas, hacia los 1140 m, frente a los Chic-Chocs y al circo del que saliste.",
@@ -799,7 +799,7 @@ HIKES.update({
 
     "americains": {
         "name": "Lago aux Américains",
-        "title": "Lago aux Américains, parque de la Gaspésie: ruta corta y mapa",
+        "title": "Lago aux Américains, parque de la Gaspésie: ruta corta",
         "description": "Ruta al lago aux Américains en el Parque Nacional de la Gaspésie: 2,6 km ida y vuelta, 90 m de desnivel, hasta un lago en un circo glaciar. Mapa y fotos.",
         "h1": "Lago aux Américains, un lago en un circo glaciar",
         "lede": "Un paseo fácil al pie de los montes McGerrigle hasta un pequeño lago al pie de laderas empinadas y boscosas, en un circo excavado por un glaciar. Una buena salida con niños, o un comienzo suave antes del Mont Xalibu.",
@@ -849,7 +849,7 @@ HIKES.update({
 
     "bonaventure": {
         "name": "Isla Bonaventure, Les Colonies",
-        "title": "Sendero Les Colonies, isla Bonaventure: ruta a la colonia de alcatraces",
+        "title": "Sendero Les Colonies, isla Bonaventure: alcatraces",
         "description": "Ruta del sendero Les Colonies en la isla Bonaventure, frente a Percé: 6,6 km ida y vuelta, 135 m de desnivel, hasta la colonia de alcatraces. Mapa y consejos.",
         "h1": "Les Colonies, hasta los alcatraces de la isla Bonaventure",
         "lede": "Frente a Percé, un paseo en barco junto al Rocher Percé y luego una caminata a través de la isla hasta los acantilados donde anidan unos 110 000 alcatraces atlánticos: la mayor colonia de Norteamérica, y la más accesible del mundo según la Sépaq.",
@@ -874,7 +874,7 @@ HIKES.update({
 
     "sainteanne": {
         "name": "Mont Sainte-Anne, Percé",
-        "title": "Ruta al Mont Sainte-Anne en Percé: sendero des Belvédères y mapa",
+        "title": "Ruta al Mont Sainte-Anne en Percé: sendero y mapa",
         "description": "Ruta al Mont Sainte-Anne sobre Percé por el sendero des Belvédères: unos 5 km ida y vuelta, unos 260 m de desnivel, vistas al Rocher Percé. Mapa y consejos.",
         "h1": "Mont Sainte-Anne, los miradores sobre Percé",
         "lede": "Justo detrás del pueblo, un sendero de miradores sube al Mont Sainte-Anne, pasa por la plataforma de cristal del Geoparque y llega a la cumbre, muy por encima del Rocher Percé, la isla Bonaventure y la bahía.",

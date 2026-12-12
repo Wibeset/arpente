@@ -92,7 +92,7 @@ def render(lang, up, alternates, current=None, indent="  "):
     html = f'''<footer class="site-footer">
   <div class="foot-top">
     <div class="foot-brand">
-      <a class="foot-logo" href="{up}{t["home"]}"><img src="{up}assets/icon.png" width="36" height="36" alt="" loading="lazy" decoding="async">Arpente</a>
+      <a class="foot-logo" href="{up}{t["home"]}"><img src="{up}assets/icon.svg" width="36" height="36" alt="" loading="lazy" decoding="async">Arpente</a>
       <p>{e(t["tagline"])}</p>
       <a class="store" href="{STORE}">{APPLE}{e(t["store"])}</a>
     </div>
@@ -106,3 +106,29 @@ def render(lang, up, alternates, current=None, indent="  "):
   </div>
 </footer>'''
     return "\n".join(indent + line if line else line for line in html.split("\n"))
+
+
+def branded(title):
+    """Add the brand to a page title only when the result stays within 60 characters."""
+    return title if len(title) + 10 > 60 else f"{title} — Arpente"
+
+
+APP_STORE = "https://apps.apple.com/app/id6831821909"
+
+
+def app_id(lang):
+    """The JSON-LD @id of the app, one per language, defined in full on that language's home page."""
+    return f"https://arpente.app/{'' if lang == 'en' else lang + '/'}#app"
+
+
+def app_stub(lang):
+    """A short MobileApplication node, so a page that is about the app defines what it points to."""
+    return {"@type": "MobileApplication", "@id": app_id(lang), "name": "Arpente", "operatingSystem": "iOS",
+            "applicationCategory": "LifestyleApplication", "installUrl": APP_STORE,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"},
+            "publisher": {"@id": "https://arpente.app/#organization"}}
+
+
+def get_app(lang, indent="      "):
+    """A compact App Store button just after a page's lede, so the app is one tap away on a phone."""
+    return f'{indent}<p class="get-app"><a class="store" href="{STORE}">{APPLE}{e(TEXT[lang]["store"])}</a></p>\n'

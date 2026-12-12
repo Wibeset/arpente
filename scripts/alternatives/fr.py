@@ -4,7 +4,7 @@
 UI = {
     "skip": "Aller au contenu",
     "breadcrumb": "Fil d’Ariane",
-    "updated": "Mis à jour le 23 novembre 2026",
+    "updated": "Mis à jour le {date}",
     "list_heading": "Les meilleures alternatives à {name}",
     "best_for": "Idéale pour",
     "glance": "Arpente et {name} en un coup d’œil",
@@ -108,8 +108,8 @@ APPS = {
 
 PAGES = {
     "strava": {
-        "title": "Les meilleures alternatives à Strava pour la marche et la randonnée (2026)",
-        "description": "Une alternative à Strava pour tes marches et randonnées ? Arpente en tête : un journal gratuit pour iPhone, cartes GPS, sans compte, sans fil ni classement.",
+        "title": "Meilleures alternatives à Strava pour la randonnée (2026)",
+        "description": "Une alternative à Strava pour tes marches et randonnées ? Arpente, un journal gratuit pour iPhone, cartes GPS, sans compte, sans fil ni classement.",
         "h1": "Les meilleures alternatives à Strava pour la marche et la randonnée",
         "crumb": "Alternative à Strava",
         "lede": "Strava est faite pour comparer : rythme, segments, kudos. Si tu marches et randonnes pour le plaisir, tu voudras peut-être une app qui se souvient simplement des endroits où tu es allé. Voici les meilleures alternatives, à commencer par la nôtre.",
@@ -127,8 +127,8 @@ PAGES = {
         "when": "Strava est faite pour l’entraînement et la communauté. Si tu cours ou roules, veux suivre tes amis, viser des segments, analyser ta fréquence cardiaque ou ta puissance, planifier des itinéraires à partir de ses cartes de chaleur, ou utiliser Android ou un navigateur, Strava en fait bien plus qu’Arpente. Rien ne t’empêche de garder Strava pour tes courses et Arpente pour tes marches et randonnées.",
     },
     "alltrails": {
-        "title": "Les meilleures alternatives à AllTrails pour enregistrer tes randonnées (2026)",
-        "description": "Une alternative gratuite à AllTrails ? Arpente en tête : un journal de randonnée pour iPhone, cartes GPS, dénivelé, export GPX. Sans compte ni abonnement.",
+        "title": "Alternatives à AllTrails pour tes randonnées (2026)",
+        "description": "Une alternative gratuite à AllTrails ? Arpente, un journal de randonnée pour iPhone, cartes GPS, dénivelé, export GPX. Sans compte ni abonnement.",
         "h1": "Les meilleures alternatives à AllTrails pour enregistrer tes randonnées",
         "crumb": "Alternative à AllTrails",
         "lede": "AllTrails t’aide à trouver un sentier. Mais une fois le sentier parcouru, où vit ta randonnée ? Voici les meilleures alternatives à AllTrails, à commencer par celle qui est faite pour garder tes randonnées.",
@@ -146,8 +146,8 @@ PAGES = {
         "when": "Si tu veux découvrir de nouveaux sentiers, lire les avis et voir les photos d’autres randonneurs, suivre un tracé dessiné par quelqu’un d’autre ou télécharger des cartes de sentiers hors ligne, AllTrails est faite pour ça, et Arpente non. Bien des randonneurs utilisent les deux : AllTrails pour choisir le sentier, Arpente pour garder la randonnée.",
     },
     "komoot": {
-        "title": "Les meilleures alternatives à Komoot pour la marche et la randonnée (2026)",
-        "description": "Une alternative simple à Komoot ? Arpente en tête : un journal gratuit de tes marches et randos pour iPhone, cartes GPS, stats, export GPX, sans région à payer.",
+        "title": "Meilleures alternatives à Komoot pour la randonnée (2026)",
+        "description": "Une alternative simple à Komoot ? Arpente, un journal gratuit de tes marches et randos pour iPhone, cartes GPS, stats, export GPX, sans région à payer.",
         "h1": "Les meilleures alternatives à Komoot pour la marche et la randonnée",
         "crumb": "Alternative à Komoot",
         "lede": "Komoot planifie ta prochaine sortie. Si tu veux seulement enregistrer une marche ou une randonnée et la garder, sans acheter de régions de carte ni de formule premium, voici les meilleures alternatives, à commencer par la nôtre.",
@@ -164,8 +164,8 @@ PAGES = {
         "when": "Si tu planifies tes itinéraires à l’avance, as besoin d’un guidage vocal sur le sentier, fais autant de vélo que de marche ou veux partager tes sorties avec des amis, Komoot est le meilleur outil. Arpente sert à garder ce que tu as marché, pas à planifier la suite.",
     },
     "gaia": {
-        "title": "Les meilleures alternatives à Gaia GPS pour la marche et la randonnée (2026)",
-        "description": "Une alternative plus simple à Gaia GPS ? Arpente en tête : un journal gratuit de tes marches et randos pour iPhone, cartes GPS, dénivelé. Sans compte ni Premium.",
+        "title": "Meilleures alternatives à Gaia GPS pour la randonnée (2026)",
+        "description": "Une alternative plus simple à Gaia GPS ? Arpente, un journal gratuit de tes marches et randos pour iPhone, cartes GPS, dénivelé. Sans compte ni Premium.",
         "h1": "Les meilleures alternatives à Gaia GPS pour la marche et la randonnée",
         "crumb": "Alternative à Gaia GPS",
         "lede": "Gaia GPS est un puissant outil de navigation pour l’arrière-pays. Si la plupart de tes sorties se font sur des sentiers balisés, dans les parcs et en ville, tu n’as peut-être pas besoin d’une douzaine de couches de cartes et d’un abonnement. Voici les meilleures alternatives, à commencer par la nôtre.",
@@ -183,8 +183,8 @@ PAGES = {
         "when": "Si tu sors des sentiers, chasses, fais du ski hors-piste ou voyages là où il n’y a pas de réseau, les cartes topographiques et satellite hors ligne, les couches et les outils de navigation de Gaia GPS en valent la peine. Arpente ne fait pas de navigation hors sentier : elle garde l’histoire des marches que tu as faites.",
     },
     "wikiloc": {
-        "title": "Les meilleures alternatives à Wikiloc pour la marche et la randonnée (2026)",
-        "description": "Une alternative à Wikiloc ? Arpente en tête : un journal gratuit et privé de tes marches et randos pour iPhone. Sans compte, sans pub, rien de publié.",
+        "title": "Meilleures alternatives à Wikiloc pour la randonnée (2026)",
+        "description": "Une alternative à Wikiloc ? Arpente, un journal gratuit et privé de tes marches et randos pour iPhone. Sans compte, sans pub, rien de publié.",
         "h1": "Les meilleures alternatives à Wikiloc pour la marche et la randonnée",
         "crumb": "Alternative à Wikiloc",
         "lede": "Wikiloc est une immense bibliothèque publique de sentiers. Mais toutes les marches ne sont pas faites pour être publiées. Si tu préfères garder tes parcours pour toi, voici les meilleures alternatives à Wikiloc, à commencer par la nôtre.",
@@ -202,8 +202,8 @@ PAGES = {
         "when": "Si tu cherches des sentiers dans une nouvelle région, veux suivre un parcours enregistré par quelqu’un d’autre ou aimes partager tes propres sentiers avec une communauté, la bibliothèque de Wikiloc est difficile à battre. Arpente ne trouve pas de sentiers : elle garde ceux que tu as parcourus.",
     },
     "outdooractive": {
-        "title": "Les meilleures alternatives à Outdooractive pour la marche et la randonnée (2026)",
-        "description": "Une alternative simple à Outdooractive ? Arpente en tête : un journal gratuit de tes marches et randos pour iPhone, cartes GPS, stats. Sans compte ni Pro.",
+        "title": "Alternatives à Outdooractive pour la randonnée (2026)",
+        "description": "Une alternative simple à Outdooractive ? Arpente, un journal gratuit de tes marches et randos pour iPhone, cartes GPS, stats. Sans compte ni Pro.",
         "h1": "Les meilleures alternatives à Outdooractive pour la marche et la randonnée",
         "crumb": "Alternative à Outdooractive",
         "lede": "Outdooractive est une plateforme complète de planification pour le plein air. Si tu veux surtout enregistrer tes marches et randonnées et les revoir ensuite, une app plus légère te conviendra peut-être mieux. Voici les meilleures alternatives, à commencer par la nôtre.",
@@ -222,7 +222,7 @@ PAGES = {
     },
     "mapmywalk": {
         "title": "Les meilleures alternatives à Map My Walk sans pub (2026)",
-        "description": "Une alternative à Map My Walk sans pub ? Arpente en tête : un journal de marche gratuit pour iPhone, cartes GPS et stats. Sans compte, sans pub, sans MVP.",
+        "description": "Une alternative à Map My Walk sans pub ? Arpente, un journal de marche gratuit pour iPhone, cartes GPS et stats. Sans compte, sans pub, sans MVP.",
         "h1": "Les meilleures alternatives à Map My Walk sans pub",
         "crumb": "Alternative à Map My Walk",
         "lede": "Map My Walk traite la marche comme un entraînement : calories, rythme, objectifs, et des pubs à moins de payer. Si tu marches pour découvrir des lieux, te changer les idées ou explorer ton quartier, voici les meilleures alternatives, à commencer par la nôtre.",
@@ -240,8 +240,8 @@ PAGES = {
         "when": "Si tu marches pour perdre du poids ou t’entraîner, veux suivre tes calories et ton rythme, profiter d’un coaching et de défis entre amis, ou utilises un téléphone Android, Map My Walk en fait plus de ce côté. Arpente sert à garder l’histoire de tes marches.",
     },
     "relive": {
-        "title": "Les meilleures alternatives à Relive pour la marche et la randonnée (2026)",
-        "description": "Une alternative à Relive ? Arpente en tête : un journal gratuit pour iPhone qui garde chaque marche et rando avec sa carte, ses stats, une note et des photos.",
+        "title": "Meilleures alternatives à Relive pour la randonnée (2026)",
+        "description": "Une alternative à Relive ? Arpente, un journal gratuit pour iPhone qui garde chaque marche et rando avec sa carte, ses stats, une note et des photos.",
         "h1": "Les meilleures alternatives à Relive pour la marche et la randonnée",
         "crumb": "Alternative à Relive",
         "lede": "Relive transforme tes sorties en vidéos à partager. Si tu préfères les garder pour toi, avec la carte, les chiffres et les photos réunis dans un endroit tranquille, voici les meilleures alternatives, à commencer par la nôtre.",
@@ -259,8 +259,8 @@ PAGES = {
         "when": "Si tu aimes partager avec tes amis un survol en 3D de ta randonnée ou de ta sortie à vélo, ou si tu enregistres déjà avec Strava ou Garmin et veux seulement la vidéo, Relive est faite pour ça. Arpente ne fait pas de vidéos : elle garde le journal de tes sorties.",
     },
     "polarsteps": {
-        "title": "Les meilleures alternatives à Polarsteps pour la marche et la randonnée (2026)",
-        "description": "Une alternative à Polarsteps pour tes marches de tous les jours ? Arpente en tête : un journal gratuit pour iPhone, cartes GPS, notes et photos. Sans compte.",
+        "title": "Alternatives à Polarsteps pour la randonnée (2026)",
+        "description": "Une alternative à Polarsteps pour tes marches de tous les jours ? Arpente, un journal gratuit pour iPhone, cartes GPS, notes et photos. Sans compte.",
         "h1": "Les meilleures alternatives à Polarsteps pour la marche et la randonnée",
         "crumb": "Alternative à Polarsteps",
         "lede": "Polarsteps est faite pour le grand voyage. Mais la plupart des lieux qu’on explore sont plus près : une boucle dans le bois, un sentier dans un parc voisin, un nouveau quartier. Pour ceux-là, voici les meilleures alternatives, à commencer par la nôtre.",
@@ -279,7 +279,7 @@ PAGES = {
     },
     "pacer": {
         "title": "Les meilleures alternatives à Pacer pour la marche (2026)",
-        "description": "Une alternative à Pacer ? Arpente en tête : un journal de marche gratuit pour iPhone qui garde chaque marche avec sa carte GPS et son dénivelé. Sans compte ni pub.",
+        "description": "Une alternative à Pacer ? Arpente, un journal de marche gratuit pour iPhone qui garde chaque marche avec sa carte GPS et son dénivelé. Sans compte ni pub.",
         "h1": "Les meilleures alternatives à Pacer pour la marche",
         "crumb": "Alternative à Pacer",
         "lede": "Pacer compte tes pas. Si tu préfères te souvenir de tes marches plutôt que les compter, avec une carte des endroits où tu es allé et quelques photos, voici les meilleures alternatives, à commencer par la nôtre.",

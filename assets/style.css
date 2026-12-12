@@ -586,3 +586,23 @@ html:not(.js) .preview .device img:first-child { opacity: 1; scale: 1; }
 /* The two walks of the "2 km or 18 km" section, then the verdict, in the headings' voice. */
 .walks .name { font-family: var(--serif); }
 .verdict { margin-top: 18px; font-family: var(--serif); font-size: 22px; color: var(--white); }
+
+/* The App Store button just after the lede: compact, and on wide screens a trail page has the promo card instead. */
+.get-app { margin-top: 24px; }
+.get-app .store { padding: 10px 18px; font-size: 15px; }
+@media (min-width: 1240px) {
+  .with-promo .get-app { display: none; }
+}
+
+/* On touch screens, links in lists and in the footer get a 44px-high target. */
+@media (pointer: coarse) {
+  .site-footer li + li { margin-top: 0; }
+  .foot-top nav a, .foot-bottom a { display: inline-block; padding-block: 12px; }
+  .foot-title { margin-bottom: 2px; }
+  .legal .areas a, .legal figcaption a { padding-block: 12px; }
+  .legal figcaption a[rel~="license"] { white-space: nowrap; }
+}
+
+/* The park's page behind the figures, just under the table. */
+.legal .source { margin-top: 14px; font-size: 14px; color: var(--muted); }
+.legal .source a { color: var(--text); }

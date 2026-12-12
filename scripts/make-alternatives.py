@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent / "alternatives"))
 import footer as site_footer  # noqa: E402
+import modified  # noqa: E402
 
 SITE = "https://arpente.app"
 TODAY = "2026-11-23"
@@ -109,8 +110,11 @@ def build(lang, pid, slugs, published, content, all_content):
     rel = lambda p: up + p
     url = f"{SITE}/{here}"
     name = apps[pid]["name"]
-    title = f"{page['title']} — Arpente"
+    title = site_footer.branded(page['title'])
     home = rel(cfg["home"])
+    changed = modified.date(here, {"page": page, "apps": {o: apps[o] for o in [pid] + page["others"]},
+                                   "rows": rows})
+    updated = ui["updated"].format(date=modified.label(lang, changed))
 
     alternates = "\n".join(
         f'  <link rel="alternate" hreflang="{l}" href="{SITE}/{path(l, slugs[l])}">' for l in LANGS
@@ -122,9 +126,10 @@ def build(lang, pid, slugs, published, content, all_content):
 
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "@id": url, "url": url, "name": title, "description": page["description"],
-         "inLanguage": lang, "datePublished": published, "dateModified": TODAY,
-         "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": f"{SITE}/#app"},
+         "inLanguage": lang, "datePublished": published, "dateModified": changed,
+         "isPartOf": {"@id": f"{SITE}/#website"}, "about": {"@id": site_footer.app_id(lang)},
          "mainEntity": {"@id": f"{url}#list"}},
+        site_footer.app_stub(lang),
         {"@type": "ItemList", "@id": f"{url}#list", "name": ui["list_name"].format(name=name),
          "itemListOrder": "https://schema.org/ItemListOrderAscending", "numberOfItems": len(ranking),
          "itemListElement": [
@@ -217,10 +222,10 @@ def build(lang, pid, slugs, published, content, all_content):
         </ol>
       </nav>
       <h1>{e(page['h1'])}</h1>
-      <p class="updated">{e(ui['updated'])}</p>
+      <p class="updated">{e(updated)}</p>
 
       <p class="lede">{e(page['lede'])}</p>
-
+{site_footer.get_app(lang)}
       <h2>{e(ui['list_heading'].format(name=name))}</h2>
       <ol class="ranking">
 {items}
@@ -281,7 +286,7 @@ def update_sitemap(contents):
             f'    <xhtml:link rel="alternate" hreflang="{l}" href="{SITE}/{path(l, slugs[l])}"/>\n' for l in LANGS
         ) + f'    <xhtml:link rel="alternate" hreflang="x-default" href="{SITE}/{path("en", slugs["en"])}"/>\n'
         for l in LANGS:
-            new += f"  <url>\n    <loc>{SITE}/{path(l, slugs[l])}</loc>\n    <lastmod>{TODAY}</lastmod>\n{links}  </url>\n"
+            new += f"  <url>\n    <loc>{SITE}/{path(l, slugs[l])}</loc>\n    <lastmod>{modified.page_date(ROOT / path(l, slugs[l]) / "index.html")}</lastmod>\n{links}  </url>\n"
     at = first if first is not None else text.index("</urlset>")
     file.write_text(text[:at] + new + text[at:])
 
@@ -309,6 +314,7 @@ def main():
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(build(lang, pid, slugs, published, c, c))
             print("wrote", out.relative_to(ROOT))
+    modified.save()
     update_sitemap(contents)
     update_llms(contents)
     print("updated sitemap.xml and llms.txt")

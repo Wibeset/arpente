@@ -4,7 +4,8 @@ MONTREAL_HUB = "fr/marches-montreal/"
 UI = {
     "skip": "Aller au contenu",
     "breadcrumb": "Fil d’Ariane",
-    "updated": "Mis à jour le 11 décembre 2026",
+    "updated": "Mis à jour le {date}",
+    "source": "Source :",
     "photo": "Photo : ",
     "facts": ["Distance", "Dénivelé", "Durée", "Difficulté", "Départ", "Saison"],
     "map": "Carte",

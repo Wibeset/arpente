@@ -1,0 +1,254 @@
+{
+ "albert": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/gaspesie/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national de la Gaspésie: hiking",
+  "label_fr": "Sépaq, Parc national de la Gaspésie : randonnée pédestre",
+  "label_es": "Sépaq, Parc national de la Gaspésie: senderismo"
+ },
+ "acropole": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/hautes-gorges-riviere-malbaie/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/hautes-gorges-riviere-malbaie/activities/hiking",
+  "label_en": "Sépaq, Parc national des Hautes-Gorges-de-la-Rivière-Malbaie: hiking",
+  "label_fr": "Sépaq, Parc national des Hautes-Gorges-de-la-Rivière-Malbaie : randonnée pédestre",
+  "label_es": "Sépaq, Parc national des Hautes-Gorges-de-la-Rivière-Malbaie: senderismo"
+ },
+ "statue": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/fjord-saguenay/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/fjord-saguenay/activities/hiking",
+  "label_en": "Sépaq, Parc national du Fjord-du-Saguenay: hiking",
+  "label_fr": "Sépaq, Parc national du Fjord-du-Saguenay : randonnée pédestre",
+  "label_es": "Sépaq, Parc national du Fjord-du-Saguenay: senderismo"
+ },
+ "jacquescartier": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/gaspesie/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national de la Gaspésie: hiking",
+  "label_fr": "Sépaq, Parc national de la Gaspésie : randonnée pédestre",
+  "label_es": "Sépaq, Parc national de la Gaspésie: senderismo"
+ },
+ "cygnes": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/grands-jardins/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national des Grands-Jardins: hiking",
+  "label_fr": "Sépaq, Parc national des Grands-Jardins : randonnée pédestre",
+  "label_es": "Sépaq, Parc national des Grands-Jardins: senderismo"
+ },
+ "loups": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/jacques-cartier/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/jacques-cartier/activities/hiking",
+  "label_en": "Sépaq, Parc national de la Jacques-Cartier: hiking",
+  "label_fr": "Sépaq, Parc national de la Jacques-Cartier : randonnée pédestre",
+  "label_es": "Sépaq, Parc national de la Jacques-Cartier: senderismo"
+ },
+ "laroche": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-tremblant/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/mont-tremblant/activities/hiking",
+  "label_en": "Sépaq, Parc national du Mont-Tremblant: hiking",
+  "label_fr": "Sépaq, Parc national du Mont-Tremblant : randonnée pédestre",
+  "label_es": "Sépaq, Parc national du Mont-Tremblant: senderismo"
+ },
+ "champlain": {
+  "url": "https://www.sepaq.com/pq/bic/annexes/randonnee_pedestre.dot?language_id=1",
+  "label_en": "Sépaq, Parc national du Bic: hiking",
+  "label_fr": "Sépaq, Parc national du Bic : randonnée pédestre",
+  "label_es": "Sépaq, Parc national du Bic: senderismo"
+ },
+ "paindesucre": {
+  "url": "https://gault.mcgill.ca/fr/randonnee-et-plein-air/",
+  "label_en": "Gault Nature Reserve (McGill University): hiking",
+  "label_fr": "Réserve naturelle Gault (Université McGill) : randonnée et plein air",
+  "label_es": "Reserva Natural Gault (Universidad McGill): senderismo"
+ },
+ "chauve": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/mont-orford/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/mont-orford/activities/hiking",
+  "label_en": "Sépaq, Parc national du Mont-Orford: hiking",
+  "label_fr": "Sépaq, Parc national du Mont-Orford : randonnée pédestre",
+  "label_es": "Sépaq, Parc national du Mont-Orford: senderismo"
+ },
+ "calvaire": {
+  "url": "https://www.sepaq.com/pq/oka/annexes/randonnee_pedestre.dot?language_id=1",
+  "label_en": "Sépaq, Parc national d’Oka: hiking",
+  "label_fr": "Sépaq, Parc national d’Oka : randonnée pédestre",
+  "label_es": "Sépaq, Parc national d’Oka: senderismo"
+ },
+ "geant": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/fjord-saguenay/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/fjord-saguenay/activities/hiking",
+  "label_en": "Sépaq, Parc national du Fjord-du-Saguenay: hiking",
+  "label_fr": "Sépaq, Parc national du Fjord-du-Saguenay : randonnée pédestre",
+  "label_es": "Sépaq, Parc national du Fjord-du-Saguenay: senderismo"
+ },
+ "beluga": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/fjord-saguenay/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/fjord-saguenay/activities/hiking",
+  "label_en": "Sépaq, Parc national du Fjord-du-Saguenay: hiking",
+  "label_fr": "Sépaq, Parc national du Fjord-du-Saguenay : randonnée pédestre",
+  "label_es": "Sépaq, Parc national du Fjord-du-Saguenay: senderismo"
+ },
+ "blanche": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/fjord-saguenay/activites/randonnee-pedestre",
+  "url_en": "https://www.sepaq.com/en/destinations/national-parks/fjord-saguenay/activities/hiking",
+  "label_en": "Sépaq, Parc national du Fjord-du-Saguenay: hiking",
+  "label_fr": "Sépaq, Parc national du Fjord-du-Saguenay : randonnée pédestre",
+  "label_es": "Sépaq, Parc national du Fjord-du-Saguenay: senderismo"
+ },
+ "hutte": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/monts-valin/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national des Monts-Valin: hiking",
+  "label_fr": "Sépaq, Parc national des Monts-Valin : randonnée pédestre",
+  "label_es": "Sépaq, Parc national des Monts-Valin: senderismo"
+ },
+ "chouenne": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/grands-jardins/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national des Grands-Jardins: hiking",
+  "label_fr": "Sépaq, Parc national des Grands-Jardins : randonnée pédestre",
+  "label_es": "Sépaq, Parc national des Grands-Jardins: senderismo"
+ },
+ "palissades": {
+  "url": "https://aventurex.ca/activite-detail/randonnee-pedestre",
+  "label_en": "Les Palissades de Charlevoix (Aventurex): hiking",
+  "label_fr": "Les Palissades de Charlevoix (Aventurex) : randonnée pédestre",
+  "label_es": "Les Palissades de Charlevoix (Aventurex): senderismo"
+ },
+ "capgaspe": {
+  "url": "https://parks.canada.ca/pn-np/qc/forillon/activ/randonnee-hiking",
+  "url_fr": "https://parcs.canada.ca/pn-np/qc/forillon/activ/randonnee-hiking",
+  "label_en": "Parks Canada, Forillon National Park: Hiking",
+  "label_fr": "Parcs Canada, parc national Forillon : randonnée",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Forillon: senderismo"
+ },
+ "saintalban": {
+  "url": "https://parks.canada.ca/pn-np/qc/forillon/activ/randonnee-hiking",
+  "url_fr": "https://parcs.canada.ca/pn-np/qc/forillon/activ/randonnee-hiking",
+  "label_en": "Parks Canada, Forillon National Park: Hiking",
+  "label_fr": "Parcs Canada, parc national Forillon : randonnée",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Forillon: senderismo"
+ },
+ "xalibu": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/gaspesie/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national de la Gaspésie: hiking",
+  "label_fr": "Sépaq, Parc national de la Gaspésie : randonnée pédestre",
+  "label_es": "Sépaq, Parc national de la Gaspésie: senderismo"
+ },
+ "americains": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/gaspesie/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national de la Gaspésie: hiking",
+  "label_fr": "Sépaq, Parc national de la Gaspésie : randonnée pédestre",
+  "label_es": "Sépaq, Parc national de la Gaspésie: senderismo"
+ },
+ "ernestlaforce": {
+  "url": "https://www.sepaq.com/fr/destinations/parcs-nationaux/gaspesie/activites/randonnee-pedestre",
+  "label_en": "Sépaq, Parc national de la Gaspésie: hiking",
+  "label_fr": "Sépaq, Parc national de la Gaspésie : randonnée pédestre",
+  "label_es": "Sépaq, Parc national de la Gaspésie: senderismo"
+ },
+ "bonaventure": {
+  "url": "https://www.sepaq.com/pq/bon/annexes/sentiers_pedestre.dot?language_id=1",
+  "label_en": "Sépaq, Parc national de l’Île-Bonaventure-et-du-Rocher-Percé: hiking",
+  "label_fr": "Sépaq, Parc national de l’Île-Bonaventure-et-du-Rocher-Percé : randonnée pédestre",
+  "label_es": "Sépaq, Parc national de l’Île-Bonaventure-et-du-Rocher-Percé: senderismo"
+ },
+ "sainteanne": {
+  "url": "https://geoparcdeperce.com/sentiers",
+  "label_en": "Géoparc mondial UNESCO de Percé: trails",
+  "label_fr": "Géoparc mondial UNESCO de Percé : sentiers",
+  "label_es": "Geoparque Mundial UNESCO de Percé: senderos"
+ },
+ "agnes": {
+  "url": "https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking",
+  "url_fr": "https://parcs.canada.ca/pn-np/ab/banff/activ/randonnee-hiking",
+  "label_en": "Parks Canada, Banff National Park: Hiking",
+  "label_fr": "Parcs Canada, parc national Banff : randonnée",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Banff: senderismo"
+ },
+ "wilcox": {
+  "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/sentiers-trails/glaciers-icefields",
+  "url_fr": "https://parcs.canada.ca/pn-np/ab/jasper/activ/experience/sentiers-trails/glaciers-icefields",
+  "label_en": "Parks Canada, Jasper National Park: Icefields Parkway trails",
+  "label_fr": "Parcs Canada, parc national Jasper : sentiers de la promenade des Glaciers",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Jasper: senderos de la Icefields Parkway"
+ },
+ "garibaldi": {
+  "url": "https://bcparks.ca/garibaldi-park/black-tusk-garibaldi-lake-area/",
+  "label_en": "BC Parks, Garibaldi Park: Black Tusk/Garibaldi Lake area",
+  "label_fr": "BC Parks, parc Garibaldi : secteur Black Tusk et lac Garibaldi",
+  "label_es": "BC Parks, Parque Garibaldi: zona de Black Tusk y el lago Garibaldi"
+ },
+ "grotto": {
+  "url": "https://parks.canada.ca/pn-np/on/bruce/activ/sentiers-trails",
+  "url_fr": "https://parcs.canada.ca/pn-np/on/bruce/activ/sentiers-trails",
+  "label_en": "Parks Canada, Bruce Peninsula National Park: Hiking",
+  "label_fr": "Parcs Canada, parc national de la Péninsule-Bruce : randonnée",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional de la Península de Bruce: senderismo"
+ },
+ "skyline": {
+  "url": "https://parks.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/skyline",
+  "url_fr": "https://parcs.canada.ca/pn-np/ns/cbreton/activ/randonnee-hiking/skyline",
+  "label_en": "Parks Canada, Cape Breton Highlands National Park: Skyline trail",
+  "label_fr": "Parcs Canada, parc national des Hautes-Terres-du-Cap-Breton : sentier Skyline",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Cape Breton Highlands: sendero Skyline"
+ },
+ "grosmorne": {
+  "url": "https://parks.canada.ca/pn-np/nl/grosmorne/activ/experiences/randonnee-hiking/mgm-gmm",
+  "url_fr": "https://parcs.canada.ca/pn-np/nl/grosmorne/activ/experiences/randonnee-hiking/mgm-gmm",
+  "label_en": "Parks Canada, Gros Morne National Park: Gros Morne Mountain trail",
+  "label_fr": "Parcs Canada, parc national du Gros-Morne : sentier du mont Gros Morne",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Gros Morne: sendero de la montaña Gros Morne"
+ },
+ "johnston": {
+  "url": "https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking",
+  "url_fr": "https://parcs.canada.ca/pn-np/ab/banff/activ/randonnee-hiking",
+  "label_en": "Parks Canada, Banff National Park: Hiking",
+  "label_fr": "Parcs Canada, parc national Banff : randonnée",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Banff: senderismo"
+ },
+ "haling": {
+  "url": "https://albertaparks.ca/parks/kananaskis/kananaskis-country/advisories-public-safety/trail-reports/canmore-and-area/ha-ling",
+  "label_en": "Alberta Parks, Kananaskis Country: Ha Ling trail report",
+  "label_fr": "Alberta Parks, Kananaskis Country : état du sentier Ha Ling",
+  "label_es": "Alberta Parks, Kananaskis Country: estado del sendero Ha Ling"
+ },
+ "fivelakes": {
+  "url": "https://parks.canada.ca/pn-np/ab/jasper/activ/experience/sentiers-trails/sud-south",
+  "url_fr": "https://parcs.canada.ca/pn-np/ab/jasper/activ/experience/sentiers-trails/sud-south",
+  "label_en": "Parks Canada, Jasper National Park: Day hikes south of town",
+  "label_fr": "Parcs Canada, parc national Jasper : randonnées au sud de la ville",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Jasper: rutas al sur del pueblo"
+ },
+ "sixglaciers": {
+  "url": "https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking",
+  "url_fr": "https://parcs.canada.ca/pn-np/ab/banff/activ/randonnee-hiking",
+  "label_en": "Parks Canada, Banff National Park: Hiking",
+  "label_fr": "Parcs Canada, parc national Banff : randonnée",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Banff: senderismo"
+ },
+ "joffre": {
+  "url": "https://bcparks.ca/joffre-lakes-park/",
+  "label_en": "BC Parks, Pipi7íyekw/Joffre Lakes Park",
+  "label_fr": "BC Parks, parc Pipi7íyekw/Joffre Lakes",
+  "label_es": "BC Parks, Parque Pipi7íyekw/Joffre Lakes"
+ },
+ "chief": {
+  "url": "https://bcparks.ca/stawamus-chief-park/",
+  "label_en": "BC Parks, Stawamus Chief Park",
+  "label_fr": "BC Parks, parc Stawamus Chief",
+  "label_es": "BC Parks, Parque Stawamus Chief"
+ },
+ "grind": {
+  "url": "https://www.metrovancouver.org/services/regional-parks/grouse-grind",
+  "label_en": "Metro Vancouver Regional Parks: Grouse Grind",
+  "label_fr": "Parcs régionaux de Metro Vancouver : Grouse Grind",
+  "label_es": "Parques regionales de Metro Vancouver: Grouse Grind"
+ },
+ "lionshead": {
+  "url": "https://www.ontarioparks.ca/park/lionshead",
+  "label_en": "Ontario Parks, Lion’s Head Provincial Park",
+  "label_fr": "Parcs Ontario, parc provincial Lion’s Head",
+  "label_es": "Ontario Parks, Parque Provincial Lion’s Head"
+ },
+ "crack": {
+  "url": "https://blog.ontarioparks.ca/hike-the-crack-killarney/",
+  "label_en": "Ontario Parks blog: Hike the Crack (Killarney)",
+  "label_fr": "Blogue de Parcs Ontario : randonnée de The Crack (Killarney)",
+  "label_es": "Blog de Ontario Parks: la ruta The Crack (Killarney)"
+ }
+}

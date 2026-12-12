@@ -7,7 +7,8 @@ For every hike in scripts/hikes/common.py (or only those named on the command li
   waypoints of the hike; BRouter gives the elevations too (SRTM);
 - water, rivers, roads and trails around it come from Overpass (OpenStreetMap), coastlines included;
 - map.svg (1200×800) and profile.svg (1200×300) go to assets/hikes/<id>/, in the style of the first maps;
-- photo-1..3.webp are Wikimedia Commons thumbnails, 1200 px wide (needs cwebp and sips).
+- photo-1..3.webp are Wikimedia Commons thumbnails, 1200 px wide, with photo-N-480.webp and
+  photo-N-800.webp copies for srcset (needs cwebp and sips).
 
 Downloads are cached in scripts/.cache/ (ignored by git). Run from anywhere:
 
@@ -181,6 +182,42 @@ def simplify(pts, tol):
             out.append(p)
     out.append(pts[-1])
     return out
+
+
+# Narrower copies of each photo, for phones and for the small cards (srcset).
+VARIANTS = (480, 800)
+
+
+def douglas_peucker(pts, eps=0.8):
+    """Drops the points that stay within eps px of the line through their neighbours: invisible, much lighter."""
+    if len(pts) < 3:
+        return pts
+    keep = [False] * len(pts)
+    keep[0] = keep[-1] = True
+    stack = [(0, len(pts) - 1)]
+    while stack:
+        a, b = stack.pop()
+        (x1, y1), (x2, y2) = pts[a], pts[b]
+        dx, dy = x2 - x1, y2 - y1
+        length = math.hypot(dx, dy)
+        far, at = 0, -1
+        for i in range(a + 1, b):
+            x, y = pts[i]
+            dist = abs(dy * x - dx * y + x2 * y1 - y2 * x1) / length if length else math.hypot(x - x1, y - y1)
+            if dist > far:
+                far, at = dist, i
+        if far > eps:
+            keep[at] = True
+            stack += [(a, at), (at, b)]
+    return [p for p, k in zip(pts, keep) if k]
+
+
+def path_rel(pts, closed=False):
+    """A path of integer points in relative coordinates: "M10,20l3-2 4,1z" is shorter than absolute ones."""
+    pts = douglas_peucker(pts)
+    steps = " ".join(f"{x - px},{y - py}" for (px, py), (x, y) in zip(pts, pts[1:]))
+    d = f"M{pts[0][0]},{pts[0][1]}" + ("l" + steps.replace(",-", "-").replace(" -", "-") if steps else "")
+    return d + ("z" if closed else "")
 
 
 def path_d(pts, closed=False, nd=0):
@@ -372,23 +409,24 @@ def draw_map(hike, route, out):
             p = clip_poly([proj(la, lo) for la, lo in poly])
             p = simplify([(round(x), round(y)) for x, y in p], 1) if p else p
             if len(p) > 2:
-                out.append(f'<path d="{path_d(p, closed=True)}"/>')
+                out.append(f'<path d="{path_rel(p, closed=True)}"/>')
         return out
 
     def line_paths(lines, attr=""):
-        out = []
+        """All the lines of one kind in a single path: they share their stroke, so they draw the same."""
+        ds = []
         for line in lines:
             for run in clip_line([proj(la, lo) for la, lo in line]):
                 run = simplify([(round(x), round(y)) for x, y in run], 1)
                 if len(run) > 1:
-                    out.append(f'<path d="{path_d(run)}"{attr}/>')
-        return out
+                    ds.append(path_rel(run))
+        return [f'<path d="{"".join(ds)}"{attr}/>'] if ds else []
 
     sea = []
     for poly in coast_polygons(join_ways(coast), proj):
         p = simplify([(round(x), round(y)) for x, y in poly], 1)
         if len(p) > 2:
-            sea.append(f'<path d="{path_d(p, closed=True)}"/>')
+            sea.append(f'<path d="{path_rel(p, closed=True)}"/>')
 
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
            f'font-family="{FONT}" font-size="19">',
@@ -518,6 +556,9 @@ def photos(hike, folder):
             cw = round(sh * ratio)
             crop = ["-crop", str((sw - cw) // 2), "0", str(cw), str(sh)]
         subprocess.run(["cwebp", "-quiet", "-q", "78", "-m", "6", *crop, "-resize", "1200", "0", str(tmp), "-o", str(out)], check=True)
+        for width in VARIANTS:
+            subprocess.run(["cwebp", "-quiet", "-q", "78", "-m", "6", *crop, "-resize", str(width), "0", str(tmp),
+                            "-o", str(out.with_name(f"photo-{i}-{width}.webp"))], check=True)
         dims = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", str(out)], capture_output=True, text=True).stdout
         print(f"  photo-{i}: {' '.join(l.split()[-1] for l in dims.splitlines()[1:])}")
 

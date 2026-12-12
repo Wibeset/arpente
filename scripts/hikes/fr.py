@@ -28,7 +28,7 @@ HIKES = {
 HIKES.update({
     "jacquescartier": {
         "name": "Mont Jacques-Cartier",
-        "title": "Randonnée du mont Jacques-Cartier, Gaspésie : sentier et carte",
+        "title": "Randonnée du mont Jacques-Cartier, Gaspésie : carte",
         "description": "Randonnée du mont Jacques-Cartier, le plus haut sommet des Chic-Chocs : 8,2 km aller-retour, 465 m de dénivelé, accès en navette. Carte et conseils.",
         "h1": "Le mont Jacques-Cartier, sur le toit des Chic-Chocs",
         "lede": "Le plus haut sommet des Chic-Chocs, à 1 268 m : une montée courte et soutenue jusqu’à un plateau de roc et de toundra, où broutent encore les caribous de la Gaspésie. On y monte en navette, quelques heures par jour.",
@@ -52,7 +52,7 @@ HIKES.update({
     },
     "cygnes": {
         "name": "Mont du Lac des Cygnes",
-        "title": "Randonnée du mont du Lac des Cygnes, Charlevoix : sentier et carte",
+        "title": "Randonnée du mont du Lac des Cygnes, Charlevoix : carte",
         "description": "Randonnée du mont du Lac des Cygnes au parc national des Grands-Jardins : 8,6 km aller-retour, 480 m de dénivelé, vue sur le cratère de Charlevoix.",
         "h1": "Le mont du Lac des Cygnes, au-dessus du cratère de Charlevoix",
         "lede": "Une montée dans la forêt boréale des Grands-Jardins jusqu’à un sommet de granit dénudé à 980 m, le lac des Cygnes à tes pieds et le grand cratère de Charlevoix tout autour.",
@@ -76,7 +76,7 @@ HIKES.update({
     },
     "loups": {
         "name": "Les Loups",
-        "title": "Sentier Les Loups, parc de la Jacques-Cartier : randonnée et carte",
+        "title": "Sentier Les Loups, parc de la Jacques-Cartier : randonnée",
         "description": "Randonnée du sentier Les Loups au parc national de la Jacques-Cartier : 11 km aller-retour jusqu’au 2e belvédère, 447 m de dénivelé. Carte et conseils.",
         "h1": "Les Loups, au-dessus de la vallée de la Jacques-Cartier",
         "lede": "À moins d’une heure de Québec, une montée raide jusqu’à deux belvédères qui plongent sur la vallée glaciaire de la rivière Jacques-Cartier, entre les montagnes arrondies des Laurentides.",
@@ -100,7 +100,7 @@ HIKES.update({
     },
     "laroche": {
         "name": "La Roche",
-        "title": "Sentier La Roche, Mont-Tremblant : randonnée au belvédère du lac Monroe",
+        "title": "Sentier La Roche, Mont-Tremblant : belvédère du lac Monroe",
         "description": "Randonnée du sentier La Roche au parc national du Mont-Tremblant : 5,4 km aller-retour jusqu’à un belvédère sur le lac Monroe, environ 250 m de dénivelé.",
         "h1": "La Roche, le belvédère du lac Monroe",
         "lede": "Une courte montée dans l’érablière du Mont-Tremblant jusqu’à une avancée de roc au-dessus du lac Monroe et de ses îles. À l’automne, l’une des vues les plus colorées des Laurentides.",
@@ -148,7 +148,7 @@ HIKES.update({
     },
     "agnes": {
         "name": "Lac Agnes",
-        "title": "Randonnée du lac Agnes et son salon de thé, Banff : sentier et carte",
+        "title": "Randonnée du lac Agnes et son salon de thé, Banff",
         "description": "Randonnée du lac Louise au salon de thé du lac Agnes, parc national Banff : 7,8 km aller-retour, 495 m de dénivelé. Carte, profil, photos et conseils.",
         "h1": "Le lac Agnes, un salon de thé au-dessus du lac Louise",
         "lede": "Depuis la rive du lac Louise, une montée classique des Rocheuses, par le lac Mirror, jusqu’à un lac de montagne dans son cirque, avec un salon de thé qui accueille les randonneurs depuis 1905.",
@@ -196,7 +196,7 @@ HIKES.update({
     },
     "garibaldi": {
         "name": "Lac Garibaldi",
-        "title": "Randonnée du lac Garibaldi, Colombie-Britannique : sentier et carte",
+        "title": "Randonnée du lac Garibaldi, Colombie-Britannique : carte",
         "description": "Randonnée au lac Garibaldi depuis Rubble Creek, parc provincial Garibaldi : 18 km aller-retour, environ 900 m de dénivelé, jusqu’à un lac turquoise.",
         "h1": "Le lac Garibaldi, un lac turquoise derrière un mur de lave",
         "lede": "Entre Squamish et Whistler, une longue montée en forêt jusqu’à un lac turquoise retenu par un mur de lave, sous les glaciers et les pics volcaniques.",
@@ -292,7 +292,7 @@ HIKES.update({
     },
     "paindesucre": {
         "name": "Pain de Sucre",
-        "title": "Pain de Sucre, mont Saint-Hilaire : randonnée, carte et conseils",
+        "title": "Pain de Sucre, mont Saint-Hilaire : randonnée et carte",
         "description": "Randonnée du Pain de Sucre au mont Saint-Hilaire, dans la Réserve naturelle Gault : 5,4 km aller-retour, 281 m de dénivelé, en vieille forêt.",
         "h1": "Le Pain de Sucre, au sommet du mont Saint-Hilaire",
         "lede": "À moins d’une heure de Montréal, une courte montée dans l’une des plus vieilles forêts du sud du Québec jusqu’à un sommet de roc nu au-dessus de la vallée du Richelieu et de la plaine de la Montérégie.",
@@ -316,7 +316,7 @@ HIKES.update({
     },
     "chauve": {
         "name": "Mont Chauve",
-        "title": "Boucle du mont Chauve, parc du Mont-Orford : randonnée et carte",
+        "title": "Boucle du mont Chauve, parc du Mont-Orford : randonnée",
         "description": "Randonnée de la boucle du mont Chauve au parc national du Mont-Orford : 10,6 km, 310 m de dénivelé, jusqu’à un sommet dénudé au-dessus du lac Stukely.",
         "h1": "Le mont Chauve, au-dessus du lac Stukely",
         "lede": "Dans les Cantons-de-l’Est, une boucle dans la forêt feuillue du Mont-Orford jusqu’à un sommet dénudé de près de 600 m, avec le lac Stukely juste en dessous et le mont Orford de l’autre côté de la vallée.",
@@ -364,7 +364,7 @@ HIKES.update({
     },
     "geant": {
         "name": "Point de vue du Géant",
-        "title": "Sentier Les Caps au point de vue du Géant, fjord du Saguenay : carte",
+        "title": "Sentier Les Caps au point de vue du Géant, fjord du Saguenay",
         "description": "Randonnée au point de vue du Géant par le sentier Les Caps, parc national du Fjord-du-Saguenay : 10,2 km aller-retour, 340 m de dénivelé. Carte et conseils.",
         "h1": "Le point de vue du Géant, au-dessus de la baie Éternité",
         "lede": "De l’autre côté de la baie Éternité par rapport au sentier de la Statue, une montée tranquille dans une forêt mature jusqu’à un belvédère haut perché au-dessus de la baie, sur les flancs du cap Éternité.",
@@ -388,7 +388,7 @@ HIKES.update({
     },
     "beluga": {
         "name": "La Halte du Béluga",
-        "title": "Sentier de la Halte du Béluga, fjord du Saguenay : voir les bélugas",
+        "title": "Sentier de la Halte du Béluga, fjord du Saguenay",
         "description": "Randonnée à la Halte du Béluga, parc national du Fjord-du-Saguenay : 6 km aller-retour, 30 m de dénivelé, pour voir les bélugas de la rive. Carte et conseils.",
         "h1": "La Halte du Béluga, à l’affût des baleines blanches",
         "lede": "Une marche facile le long de la baie Sainte-Marguerite jusqu’à un belvédère sur le fjord, l’un des meilleurs endroits pour observer les bélugas du Saint-Laurent depuis la rive, en juillet et en août.",
@@ -412,7 +412,7 @@ HIKES.update({
     },
     "blanche": {
         "name": "Montagne Blanche",
-        "title": "Montagne Blanche, fjord du Saguenay : par le sentier des Chutes",
+        "title": "Montagne Blanche, fjord du Saguenay : sentier des Chutes",
         "description": "Randonnée à la montagne Blanche, parc national du Fjord-du-Saguenay : 13,8 km aller-retour, 550 m de dénivelé, jusqu’à un sommet dénudé. Carte et conseils.",
         "h1": "La montagne Blanche, un sommet dénudé au-dessus du fjord",
         "lede": "Depuis L’Anse-Saint-Jean, une longue montée le long des chutes jusqu’au plus haut sommet accessible du parc : un dôme de roc dénudé avec une vue de 360° sur le fjord du Saguenay.",
@@ -436,7 +436,7 @@ HIKES.update({
     },
     "hutte": {
         "name": "Pic de la Hutte",
-        "title": "Pic de la Hutte, parc des Monts-Valin : randonnée jusqu’à 902 m",
+        "title": "Pic de la Hutte, parc des Monts-Valin : randonnée et carte",
         "description": "Randonnée au pic de la Hutte, parc national des Monts-Valin : 16 km aller-retour, 670 m de dénivelé, de pic en pic au nord du Saguenay. Carte et conseils.",
         "h1": "Le pic de la Hutte, les sommets des monts Valin",
         "lede": "Au nord du Saguenay, une longue montée de pic en pic, par la Tête de Chien et le Grand Corbeau, jusqu’à un sommet de 902 m où la végétation devient nordique et la vue couvre une grande partie de la région.",
@@ -460,7 +460,7 @@ HIKES.update({
     },
     "chouenne": {
         "name": "La Chouenne",
-        "title": "Sentier La Chouenne, Grands-Jardins : randonnée, carte et conseils",
+        "title": "Sentier La Chouenne, Grands-Jardins : randonnée et carte",
         "description": "Randonnée de La Chouenne au parc national des Grands-Jardins : 4,6 km aller-retour, 230 m de dénivelé, jusqu’à un sommet de 730 m au-dessus de la vallée.",
         "h1": "La Chouenne, une courte montée au-dessus de la vallée",
         "lede": "Au même départ que le mont du Lac des Cygnes, une montée plus courte jusqu’à un sommet rocheux dégagé à 730 m, qui plonge sur une vallée profonde bordée de parois de granit.",
@@ -484,7 +484,7 @@ HIKES.update({
     },
     "palissades": {
         "name": "Les Palissades",
-        "title": "Boucle de l’Aigle, Palissades de Charlevoix : randonnée et carte",
+        "title": "Boucle de l’Aigle, Palissades de Charlevoix : randonnée",
         "description": "Randonnée de la boucle de l’Aigle aux Palissades de Charlevoix, près de Saint-Siméon : 4,7 km, environ 250 m de dénivelé, sur le haut des falaises.",
         "h1": "Les Palissades, sur le haut des falaises",
         "lede": "Près de Saint-Siméon, une boucle qui monte le long d’un ruisseau en cascades jusqu’au sommet des parois de granit des Palissades, haut lieu de l’escalade, avec vue sur le lac à Jean et les méandres de la rivière Noire.",
@@ -508,7 +508,7 @@ HIKES.update({
     },
     "johnston": {
         "name": "Canyon Johnston",
-        "title": "Canyon Johnston jusqu’aux chutes supérieures, Banff : sentier et carte",
+        "title": "Canyon Johnston jusqu’aux chutes supérieures, Banff",
         "description": "Randonnée du canyon Johnston aux chutes supérieures, parc national Banff : 4,8 km aller-retour, 215 m de dénivelé, sur des passerelles. Carte, photos, conseils.",
         "h1": "Le canyon Johnston, des passerelles jusqu’aux chutes supérieures",
         "lede": "Sur la promenade de la Vallée-de-la-Bow, un sentier asphalté et des passerelles d’acier fixées aux parois suivent le ruisseau Johnston dans un canyon de calcaire étroit, des chutes inférieures jusqu’aux 30 m des chutes supérieures.",
@@ -532,7 +532,7 @@ HIKES.update({
     },
     "haling": {
         "name": "Pic Ha Ling",
-        "title": "Randonnée du pic Ha Ling, Canmore : sentier, carte et conseils",
+        "title": "Randonnée du pic Ha Ling, Canmore : sentier et carte",
         "description": "Randonnée du pic Ha Ling au-dessus de Canmore, Kananaskis : 7,8 km aller-retour, 810 m de dénivelé jusqu’à un sommet de 2 474 m. Carte, photos et conseils.",
         "h1": "Le pic Ha Ling, la falaise au-dessus de Canmore",
         "lede": "Au-dessus de Canmore, un sentier raide monte dans la forêt jusqu’à un col, puis sur la roche instable jusqu’au haut de la falaise que toute la ville regarde, avec la vallée de la Bow à tes pieds.",
@@ -580,7 +580,7 @@ HIKES.update({
     },
     "sixglaciers": {
         "name": "Plaine des Six Glaciers",
-        "title": "Plaine des Six Glaciers et son salon de thé, lac Louise : carte",
+        "title": "Plaine des Six Glaciers et son salon de thé, lac Louise",
         "description": "Randonnée du lac Louise au salon de thé de la Plaine des Six Glaciers, parc national Banff : 11,8 km aller-retour, 595 m de dénivelé. Carte, profil, photos.",
         "h1": "La Plaine des Six Glaciers, au pied du mont Victoria",
         "lede": "Depuis la rive du lac Louise, un sentier longe le lac jusqu’au bout, puis monte le long des moraines du glacier Victoria jusqu’à un salon de thé dans les arbres et une vue sur les glaciers qui nourrissent le lac.",
@@ -604,7 +604,7 @@ HIKES.update({
     },
     "joffre": {
         "name": "Lacs Joffre",
-        "title": "Randonnée des lacs Joffre, Colombie-Britannique : sentier et carte",
+        "title": "Randonnée des lacs Joffre, Colombie-Britannique : carte",
         "description": "Randonnée des lacs Joffre jusqu’au lac supérieur, près de Pemberton : 9,4 km aller-retour, 490 m de dénivelé, trois lacs glaciaires. Carte, laissez-passer.",
         "h1": "Les lacs Joffre, trois lacs turquoise sous un glacier",
         "lede": "À l’est de Pemberton, une montée régulière en forêt le long de trois lacs, chacun plus haut et plus bleu que le précédent, jusqu’au lac supérieur, sous le glacier Matier. Le parc, Pipi7íyekw en langue lil̓wat, est géré avec la Nation lil̓wat et les N’Quatqua.",
@@ -628,7 +628,7 @@ HIKES.update({
     },
     "chief": {
         "name": "Stawamus Chief",
-        "title": "Le Stawamus Chief jusqu’au deuxième sommet, Squamish : sentier et carte",
+        "title": "Le Stawamus Chief jusqu’au deuxième sommet, Squamish",
         "description": "Randonnée du Stawamus Chief jusqu’au deuxième sommet, à Squamish : 1,7 km à l’aller, 590 m de dénivelé, avec escaliers, chaînes et échelles. Carte et conseils.",
         "h1": "Le Stawamus Chief, un dôme de granit au-dessus de Howe Sound",
         "lede": "Au-dessus de Squamish, une montée courte et sans répit par l’arrière de l’un des plus grands monolithes de granit du monde, jusqu’à des sommets dénudés qui dominent Howe Sound et la vallée de la Squamish.",
@@ -652,7 +652,7 @@ HIKES.update({
     },
     "grind": {
         "name": "Grouse Grind",
-        "title": "Le Grouse Grind, North Vancouver : sentier, carte et conseils",
+        "title": "Le Grouse Grind, North Vancouver : sentier et carte",
         "description": "Le Grouse Grind à North Vancouver : 2,5 km de montée, 800 m de dénivelé et 2 830 marches, en montée seulement, puis la télécabine pour descendre.",
         "h1": "Le Grouse Grind, 800 m tout droit sur le mont Grouse",
         "lede": "Aux portes de North Vancouver, un sentier qui monte tout droit sur le flanc du mont Grouse, par des marches et des racines, sans un seul replat. En haut, le chalet et une vue sur la ville, le port et le détroit de Géorgie.",
@@ -676,7 +676,7 @@ HIKES.update({
     },
     "lionshead": {
         "name": "Lion’s Head",
-        "title": "Belvédère de Lion’s Head, péninsule Bruce : randonnée et carte",
+        "title": "Belvédère de Lion’s Head, péninsule Bruce : randonnée",
         "description": "Randonnée au belvédère de Lion’s Head par le sentier Bruce, péninsule Bruce : environ 7 km aller-retour, au-dessus des falaises de la baie Georgienne.",
         "h1": "Lion’s Head, les falaises de l’escarpement du Niagara sur la baie Georgienne",
         "lede": "Sur la péninsule Bruce, une marche sur le sentier Bruce, dans une forêt de thuyas, jusqu’au bord de l’escarpement du Niagara, où des falaises blanches plongent dans l’eau turquoise de la baie Georgienne.",
@@ -700,7 +700,7 @@ HIKES.update({
     },
     "crack": {
         "name": "The Crack",
-        "title": "Randonnée The Crack, parc provincial Killarney : sentier et carte",
+        "title": "Randonnée The Crack, parc Killarney : sentier et carte",
         "description": "Randonnée The Crack au parc provincial Killarney : 6 km aller-retour selon Ontario Parks, environ 4 h, par une faille de blocs jusqu’à une crête de quartzite.",
         "h1": "The Crack, une faille dans les collines blanches de Killarney",
         "lede": "Dans les monts La Cloche, le sentier le plus difficile de Killarney monte par une faille remplie de blocs jusqu’à une crête de quartzite blanc, au-dessus d’un pays de lacs bleus et de pins peint par le Groupe des Sept.",
@@ -724,7 +724,7 @@ HIKES.update({
     },
     "capgaspe": {
         "name": "Cap Gaspé",
-        "title": "Randonnée au phare de Cap-Gaspé, Forillon : sentier Les Graves",
+        "title": "Randonnée au phare de Cap-Gaspé, Forillon : Les Graves",
         "description": "Randonnée du sentier Les Graves jusqu’au phare de Cap-Gaspé, parc national Forillon : 8 km aller-retour, 310 m de dénivelé. Carte et conseils.",
         "h1": "Cap Gaspé, le bout du monde de Forillon",
         "lede": "Tout au bout de la péninsule de Forillon, un sentier côtier au-dessus des anses de galets mène à un phare juché sur une falaise de 95 m, puis descend jusqu’au fameux bout du monde.",
@@ -749,7 +749,7 @@ HIKES.update({
 
     "saintalban": {
         "name": "Mont Saint-Alban",
-        "title": "Randonnée du mont Saint-Alban, Forillon : tour d’observation et carte",
+        "title": "Randonnée du mont Saint-Alban, Forillon : tour et carte",
         "description": "Randonnée du mont Saint-Alban depuis Cap-Bon-Ami, parc national Forillon : 3,6 km aller-retour, 282 m de dénivelé, jusqu’à une tour d’observation.",
         "h1": "Le mont Saint-Alban, une tour au-dessus des falaises de Forillon",
         "lede": "Depuis l’anse de Cap-Bon-Ami, une montée courte et raide jusqu’à une tour d’observation à 285 m, avec le golfe du Saint-Laurent d’un côté, la forêt à perte de vue de l’autre et les falaises calcaires de Forillon en contrebas.",
@@ -774,7 +774,7 @@ HIKES.update({
 
     "xalibu": {
         "name": "Mont Xalibu",
-        "title": "Randonnée du mont Xalibu, parc de la Gaspésie : sentier et carte",
+        "title": "Randonnée du mont Xalibu, parc de la Gaspésie : carte",
         "description": "Randonnée du mont Xalibu au parc national de la Gaspésie : 10,6 km aller-retour depuis le lac aux Américains, 540 m de dénivelé. Carte et conseils.",
         "h1": "Le mont Xalibu, au-dessus du cirque du lac aux Américains",
         "lede": "Dans les monts McGerrigle, une montée en forêt, raide et soutenue, depuis un lac glaciaire jusqu’à un sommet dénudé de pierres éclatées, vers 1 140 m, face aux Chic-Chocs et au cirque d’où tu es parti.",
@@ -799,7 +799,7 @@ HIKES.update({
 
     "americains": {
         "name": "Lac aux Américains",
-        "title": "Lac aux Américains, parc de la Gaspésie : courte randonnée et carte",
+        "title": "Lac aux Américains, parc de la Gaspésie : randonnée",
         "description": "Randonnée au lac aux Américains, parc national de la Gaspésie : 2,6 km aller-retour, 90 m de dénivelé, jusqu’à un lac dans un cirque glaciaire.",
         "h1": "Le lac aux Américains, un lac dans un cirque glaciaire",
         "lede": "Une marche facile au pied des monts McGerrigle jusqu’à un petit lac adossé à des versants raides et boisés, dans un cirque creusé par un glacier. Une belle sortie avec des enfants, ou un départ en douceur avant le mont Xalibu.",
@@ -824,7 +824,7 @@ HIKES.update({
 
     "ernestlaforce": {
         "name": "Mont Ernest-Laforce",
-        "title": "Mont Ernest-Laforce, parc de la Gaspésie : boucle, carte et conseils",
+        "title": "Mont Ernest-Laforce, parc de la Gaspésie : boucle et carte",
         "description": "Randonnée du mont Ernest-Laforce au parc national de la Gaspésie : boucle de 4,6 km, 155 m de dénivelé, vue à 360° sur les montagnes. Carte et conseils.",
         "h1": "Le mont Ernest-Laforce, une grande vue pour un petit effort",
         "lede": "Au cœur du parc national de la Gaspésie, une courte boucle jusqu’à un sommet qui fait le tour des montagnes du parc, du mont Albert aux McGerrigle. La Sépaq le présente comme le meilleur ratio effort-paysage du parc.",
@@ -849,7 +849,7 @@ HIKES.update({
 
     "bonaventure": {
         "name": "Île Bonaventure, Les Colonies",
-        "title": "Sentier Les Colonies, île Bonaventure : randonnée aux fous de Bassan",
+        "title": "Sentier Les Colonies, île Bonaventure : fous de Bassan",
         "description": "Randonnée du sentier Les Colonies sur l’île Bonaventure, à Percé : 6,6 km aller-retour, 135 m de dénivelé, jusqu’à la colonie de fous de Bassan.",
         "h1": "Les Colonies, jusqu’aux fous de Bassan de l’île Bonaventure",
         "lede": "Au large de Percé, une traversée en bateau devant le rocher Percé, puis une marche à travers l’île jusqu’aux falaises où nichent quelque 110 000 fous de Bassan : la plus importante colonie d’Amérique du Nord, et la plus accessible au monde selon la Sépaq.",
@@ -874,7 +874,7 @@ HIKES.update({
 
     "sainteanne": {
         "name": "Mont Sainte-Anne, Percé",
-        "title": "Randonnée du mont Sainte-Anne à Percé : sentier des Belvédères",
+        "title": "Randonnée du mont Sainte-Anne à Percé : sentier et carte",
         "description": "Randonnée du mont Sainte-Anne à Percé par le sentier des Belvédères : environ 5 km aller-retour, environ 260 m de dénivelé, vue sur le rocher Percé.",
         "h1": "Le mont Sainte-Anne, les belvédères au-dessus de Percé",
         "lede": "Juste derrière le village, un sentier de belvédères grimpe le mont Sainte-Anne, passe par la plateforme vitrée du Géoparc et mène au sommet, bien au-dessus du rocher Percé, de l’île Bonaventure et de la baie.",

@@ -4,7 +4,8 @@ MONTREAL_HUB = "montreal-walks/"
 UI = {
     "skip": "Skip to content",
     "breadcrumb": "Breadcrumb",
-    "updated": "Last updated: December 11, 2026",
+    "updated": "Last updated: {date}",
+    "source": "Source:",
     "photo": "Photo: ",
     "facts": ["Distance", "Elevation gain", "Time", "Difficulty", "Start", "Season"],
     "map": "Map",

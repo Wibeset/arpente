@@ -4,7 +4,7 @@
 UI = {
     "skip": "Skip to content",
     "breadcrumb": "Breadcrumb",
-    "updated": "Last updated: November 23, 2026",
+    "updated": "Last updated: {date}",
     "list_heading": "The best {name} alternatives",
     "best_for": "Best for",
     "glance": "Arpente and {name} at a glance",
@@ -109,7 +109,7 @@ APPS = {
 PAGES = {
     "strava": {
         "title": "The Best Strava Alternatives for Walking and Hiking (2026)",
-        "description": "Looking for a Strava alternative for walks and hikes? Arpente comes first: a free iPhone journal with GPS maps, no account, no feed and no leaderboards.",
+        "description": "Looking for a Strava alternative for walks and hikes? Arpente is a free iPhone journal with GPS maps, no account, no feed and no leaderboards.",
         "h1": "The best Strava alternatives for walking and hiking",
         "crumb": "Strava alternative",
         "lede": "Strava is built to compare: pace, segments, kudos. If you walk and hike for the pleasure of it, you may want an app that simply remembers where you went. Here are the best alternatives, starting with ours.",
@@ -128,7 +128,7 @@ PAGES = {
     },
     "alltrails": {
         "title": "The Best AllTrails Alternatives to Record Your Hikes (2026)",
-        "description": "Looking for a free AllTrails alternative? Arpente comes first: an iPhone hiking journal with GPS maps, elevation and GPX export. No account, no subscription.",
+        "description": "Looking for a free AllTrails alternative? Arpente is an iPhone hiking journal with GPS maps, elevation and GPX export. No account, no subscription.",
         "h1": "The best AllTrails alternatives to record your hikes",
         "crumb": "AllTrails alternative",
         "lede": "AllTrails helps you find a trail. But once you’ve walked it, where does the hike live? Here are the best AllTrails alternatives, starting with the one made to keep your hikes.",
@@ -147,7 +147,7 @@ PAGES = {
     },
     "komoot": {
         "title": "The Best Komoot Alternatives for Walks and Hikes (2026)",
-        "description": "Looking for a simple Komoot alternative? Arpente comes first: a free iPhone journal of your walks and hikes with GPS maps, stats and GPX export. No paid regions.",
+        "description": "Looking for a simple Komoot alternative? Arpente is a free iPhone journal of your walks and hikes with GPS maps, stats and GPX export. No paid regions.",
         "h1": "The best Komoot alternatives for walks and hikes",
         "crumb": "Komoot alternative",
         "lede": "Komoot plans your next tour. If all you want is to record a walk or a hike and keep it, without buying map regions or a premium plan, these are the best alternatives, starting with ours.",
@@ -165,7 +165,7 @@ PAGES = {
     },
     "gaia": {
         "title": "The Best Gaia GPS Alternatives for Walks and Hikes (2026)",
-        "description": "Looking for a simpler Gaia GPS alternative? Arpente comes first: a free iPhone journal of your walks and hikes with GPS maps and elevation. No account, no Premium.",
+        "description": "Looking for a simpler Gaia GPS alternative? Arpente is a free iPhone journal of your walks and hikes with GPS maps and elevation. No account, no Premium.",
         "h1": "The best Gaia GPS alternatives for walks and hikes",
         "crumb": "Gaia GPS alternative",
         "lede": "Gaia GPS is a powerful navigation tool for the backcountry. If most of your outings are on marked trails, in parks and around town, you may not need a dozen map layers and a membership. Here are the best alternatives, starting with ours.",
@@ -184,7 +184,7 @@ PAGES = {
     },
     "wikiloc": {
         "title": "The Best Wikiloc Alternatives for Walks and Hikes (2026)",
-        "description": "Looking for a Wikiloc alternative? Arpente comes first: a free, private iPhone journal of your walks and hikes. No account, no ads, no public trails, GPX export.",
+        "description": "Looking for a Wikiloc alternative? Arpente is a free, private iPhone journal of your walks and hikes. No account, no ads, no public trails, GPX export.",
         "h1": "The best Wikiloc alternatives for walks and hikes",
         "crumb": "Wikiloc alternative",
         "lede": "Wikiloc is a giant public library of trails. But not every walk is meant to be published. If you’d rather keep your routes to yourself, here are the best Wikiloc alternatives, starting with ours.",
@@ -202,8 +202,8 @@ PAGES = {
         "when": "If you’re looking for trails in a new region, want to follow a route recorded by someone else, or like to share your own trails with a community, Wikiloc’s library is hard to beat. Arpente doesn’t find trails: it keeps the ones you’ve walked.",
     },
     "outdooractive": {
-        "title": "The Best Outdooractive Alternatives for Walks and Hikes (2026)",
-        "description": "Looking for a simple Outdooractive alternative? Arpente comes first: a free iPhone journal of your walks and hikes with GPS maps and stats. No account, no Pro plan.",
+        "title": "Best Outdooractive Alternatives for Walks and Hikes (2026)",
+        "description": "Looking for a simple Outdooractive alternative? Arpente is a free iPhone journal of your walks and hikes with GPS maps and stats. No account, no Pro plan.",
         "h1": "The best Outdooractive alternatives for walks and hikes",
         "crumb": "Outdooractive alternative",
         "lede": "Outdooractive is a complete planning platform for the outdoors. If you mostly want to record your walks and hikes and look back on them, a lighter app may suit you better. Here are the best alternatives, starting with ours.",
@@ -222,7 +222,7 @@ PAGES = {
     },
     "mapmywalk": {
         "title": "The Best Map My Walk Alternatives Without Ads (2026)",
-        "description": "Looking for a Map My Walk alternative without ads? Arpente comes first: a free iPhone walking journal with GPS maps and stats. No account, no ads, no MVP plan.",
+        "description": "Looking for a Map My Walk alternative without ads? Arpente is a free iPhone walking journal with GPS maps and stats. No account, no ads, no MVP plan.",
         "h1": "The best Map My Walk alternatives without ads",
         "crumb": "Map My Walk alternative",
         "lede": "Map My Walk treats walking as a workout: calories, pace, goals, with ads unless you pay. If you walk to see places, clear your head or explore your neighbourhood, here are the best alternatives, starting with ours.",
@@ -241,7 +241,7 @@ PAGES = {
     },
     "relive": {
         "title": "The Best Relive Alternatives for Walks and Hikes (2026)",
-        "description": "Looking for a Relive alternative? Arpente comes first: a free iPhone journal that keeps each walk and hike with its map, stats, note and photos. No account needed.",
+        "description": "Looking for a Relive alternative? Arpente is a free iPhone journal that keeps each walk and hike with its map, stats, note and photos. No account needed.",
         "h1": "The best Relive alternatives for walks and hikes",
         "crumb": "Relive alternative",
         "lede": "Relive turns your outings into videos to share. If you’d rather keep them for yourself, with the map, the numbers and the photos in one quiet place, here are the best alternatives, starting with ours.",
@@ -260,7 +260,7 @@ PAGES = {
     },
     "polarsteps": {
         "title": "The Best Polarsteps Alternatives for Walks and Hikes (2026)",
-        "description": "Looking for a Polarsteps alternative for everyday walks and hikes? Arpente comes first: a free iPhone journal with GPS maps, notes and photos. No account needed.",
+        "description": "Looking for a Polarsteps alternative for everyday walks and hikes? Arpente is a free iPhone journal with GPS maps, notes and photos. No account needed.",
         "h1": "The best Polarsteps alternatives for walks and hikes",
         "crumb": "Polarsteps alternative",
         "lede": "Polarsteps is made for the big trip. But most of the places we explore are closer: a loop in the woods, a trail in a nearby park, a new neighbourhood. For those, here are the best alternatives, starting with ours.",
@@ -279,7 +279,7 @@ PAGES = {
     },
     "pacer": {
         "title": "The Best Pacer Alternatives for Walking (2026)",
-        "description": "Looking for a Pacer alternative? Arpente comes first: a free iPhone walking journal that keeps each walk with its GPS map, distance and elevation. No account, no ads.",
+        "description": "Looking for a Pacer alternative? Arpente is a free iPhone walking journal that keeps each walk with its GPS map, distance and elevation. No account, no ads.",
         "h1": "The best Pacer alternatives for walking",
         "crumb": "Pacer alternative",
         "lede": "Pacer counts your steps. If you’d rather remember your walks than count them, with a map of where you went and a few photos, here are the best alternatives, starting with ours.",
