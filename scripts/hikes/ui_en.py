@@ -57,6 +57,7 @@ AREA_NAMES = {
     "south": "Montréal, the Laurentians and the Eastern Townships",
     "rockies": "The Rockies, Alberta",
     "bc": "British Columbia",
+    "prairies": "The Prairies: Saskatchewan and Manitoba",
     "ontario": "Ontario",
     "atlantic": "Atlantic Canada",
 }

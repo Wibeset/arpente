@@ -250,5 +250,33 @@
   "label_en": "Ontario Parks blog: Hike the Crack (Killarney)",
   "label_fr": "Blogue de Parcs Ontario : randonnée de The Crack (Killarney)",
   "label_es": "Blog de Ontario Parks: la ruta The Crack (Killarney)"
+ },
+ "seventymile": {
+  "url": "https://parks.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/70_mile",
+  "url_fr": "https://parcs.canada.ca/pn-np/sk/grasslands/activ/experiences/randonee-hiking/70_mile",
+  "label_en": "Parks Canada, Grasslands National Park: 70 Mile Butte trail",
+  "label_fr": "Parcs Canada, parc national des Prairies : sentier de la Butte-70 Mile",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Grasslands: sendero 70 Mile Butte"
+ },
+ "gorgecreek": {
+  "url": "https://parks.canada.ca/pn-np/mb/riding/visit/activ4/activ6",
+  "url_fr": "https://parcs.canada.ca/pn-np/mb/riding/visit/activ4/activ6",
+  "label_en": "Parks Canada, Riding Mountain National Park: summer trails",
+  "label_fr": "Parcs Canada, parc national du Mont-Riding : sentiers d’été",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Riding Mountain: senderos de verano"
+ },
+ "dickson": {
+  "url": "https://parks.canada.ca/pn-np/nb/fundy/visit/sentiers-trails/dickson",
+  "url_fr": "https://parcs.canada.ca/pn-np/nb/fundy/visit/sentiers-trails/dickson",
+  "label_en": "Parks Canada, Fundy National Park: Dickson Falls trail",
+  "label_fr": "Parcs Canada, parc national Fundy : sentier des chutes Dickson",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional Fundy: sendero Dickson Falls"
+ },
+ "greenwich": {
+  "url": "https://parks.canada.ca/pn-np/pe/pei-ipe/activ/sentiers-trails/greenwich-dune",
+  "url_fr": "https://parcs.canada.ca/pn-np/pe/pei-ipe/activ/sentiers-trails/greenwich-dune",
+  "label_en": "Parks Canada, Prince Edward Island National Park: Greenwich Dunes trail",
+  "label_fr": "Parcs Canada, parc national de l’Île-du-Prince-Édouard : sentier des dunes de Greenwich",
+  "label_es": "Parques de Canadá (Parks Canada), Parque Nacional de la Isla del Príncipe Eduardo: sendero Greenwich Dunes"
  }
 }

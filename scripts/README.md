@@ -36,7 +36,7 @@ qu’en anglais et en français : les pages espagnoles le disent, et le JSON-LD 
 | `/gpx-export/` | `/fr/export-gpx/` | `/es/exportar-gpx/` |
 | `/free-walking-app/` | `/fr/application-marche-gratuite/` | `/es/app-caminar-gratis/` |
 | `/quebec-hikes/` (+ `mont-albert/`, `acropole-des-draveurs/`, `sentier-de-la-statue/`, `mont-jacques-cartier/`, `mont-du-lac-des-cygnes/`, `les-loups/`, `la-roche/`, `pic-champlain/`) | `/fr/randonnees-quebec/` (mêmes fiches) | `/es/rutas-quebec/` (mêmes fiches) |
-| `/canada-hikes/` (+ `lake-agnes/`, `wilcox-pass/`, `garibaldi-lake/`, `the-grotto/`, `skyline-trail/`, `gros-morne-mountain/`) | `/fr/randonnees-canada/` (mêmes fiches) | `/es/rutas-canada/` (mêmes fiches) |
+| `/canada-hikes/` (+ 19 fiches, au moins une par province hors Québec : voir `HIKES` dans `scripts/hikes/common.py`) | `/fr/randonnees-canada/` (mêmes fiches) | `/es/rutas-canada/` (mêmes fiches) |
 | `/montreal-walks/` (+ `lachine-canal/`, `mount-royal/`) | `/fr/marches-montreal/` (+ `canal-de-lachine/`, `mont-royal/`) | `/es/paseos-montreal/` (+ `canal-de-lachine/`, `mont-royal/`) |
 
 Chaque page déclare ses trois équivalents (`hreflang`) et le pied de page mène aux deux autres langues. Les liens

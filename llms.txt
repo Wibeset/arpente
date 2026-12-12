@@ -33,7 +33,7 @@ Key facts:
 - [GPX export](https://arpente.app/gpx-export/): How to record a walk or hike on iPhone and export it as a GPX file with Arpente, then open it in another mapping or hiking app. Free, no account.
 - [Free walking app](https://arpente.app/free-walking-app/): Arpente is a free walking app for iPhone: record walks with GPS, see your distance, time and elevation, and keep a journal. No ads, no subscription, no account.
 - [Hikes in Québec](https://arpente.app/quebec-hikes/): 24 great day hikes in Québec: Gaspésie, Charlevoix, the Saguenay Fjord, the Eastern Townships and around Montréal. Distance, elevation, maps and tips.
-- [Hikes in Canada](https://arpente.app/canada-hikes/): 15 great day hikes across Canada: Banff, Jasper, Kananaskis, Joffre Lakes and the Chief in BC, the Bruce Peninsula, Killarney, Nova Scotia, Newfoundland.
+- [Hikes in Canada](https://arpente.app/canada-hikes/): 19 great day hikes in every province of Canada: Banff and Jasper, BC’s coast, the Prairies, Ontario, the Maritimes and Newfoundland. Maps and tips.
 - [Walks in Montréal](https://arpente.app/montreal-walks/): The Lachine Canal path, Mount Royal up to the Kondiaronk lookout, and a loop through your own neighbourhood: three walks in Montréal to record and keep.
 - [Mont Albert](https://arpente.app/quebec-hikes/mont-albert/): Hiking Mont Albert in Parc national de la Gaspésie: 11.6 km return by the north side or a 17.3 km loop, about 860 m of climbing. Map, profile, photos, tips.
 - [Acropole des Draveurs](https://arpente.app/quebec-hikes/acropole-des-draveurs/): Hiking the Acropole des Draveurs in Parc national des Hautes-Gorges-de-la-Rivière-Malbaie: about 10.4 km return, 800 m of climbing. Map, photos and tips.
@@ -74,6 +74,10 @@ Key facts:
 - [Grouse Grind](https://arpente.app/canada-hikes/grouse-grind/): Hiking the Grouse Grind in North Vancouver: 2.5 km up, 800 m of climbing and 2,830 steps, uphill only, then the gondola down. Map, profile and tips.
 - [Lion’s Head](https://arpente.app/canada-hikes/lions-head/): Hiking to the Lion’s Head lookout on the Bruce Trail, Bruce Peninsula: about 7 km return from McCurdy Drive, over Georgian Bay cliffs. Map, parking, tips.
 - [The Crack](https://arpente.app/canada-hikes/the-crack-killarney/): Hiking The Crack in Killarney Provincial Park: 6 km return by Ontario Parks, about 4 h, through a boulder cleft to a white quartzite ridge. Map and tips.
+- [70 Mile Butte](https://arpente.app/canada-hikes/70-mile-butte/): Hiking 70 Mile Butte in Grasslands National Park, Saskatchewan: a 2 km loop, about 4 km from the parking, over the Frenchman River valley. Map and tips.
+- [Gorge Creek](https://arpente.app/canada-hikes/gorge-creek/): Hiking the Gorge Creek Trail in Riding Mountain National Park, Manitoba: 6.4 km one way up the Manitoba Escarpment, ferns, creeks and prairie views.
+- [Dickson Falls](https://arpente.app/canada-hikes/dickson-falls/): Walking the Dickson Falls loop in Fundy National Park, New Brunswick: 1.5 km of boardwalks and stairs to the park’s most photographed waterfall.
+- [Greenwich Dunes](https://arpente.app/canada-hikes/greenwich-dunes/): Hiking the Greenwich Dunes Trail in Prince Edward Island National Park: 4.6 km return, on a floating boardwalk to the island’s biggest sand dunes.
 - [Lachine Canal](https://arpente.app/montreal-walks/lachine-canal/): Walking the Lachine Canal path in Montréal, from the Old Port to Lachine: 14.5 km, flat, past locks, old factories and Atwater Market. Map, photos and tips.
 - [Mount Royal](https://arpente.app/montreal-walks/mount-royal/): Walking up Mount Royal from the top of rue Peel: about 1.4 km to the Kondiaronk lookout, 2 km to the cross, 150 m of climbing. Map, profile, photos and tips.
 
@@ -97,7 +101,7 @@ Key facts:
 - [Export GPX](https://arpente.app/fr/export-gpx/): Comment enregistrer une marche ou une randonnée sur iPhone, l’exporter en GPX avec Arpente et l’ouvrir dans une autre app de cartes. Gratuit, sans compte.
 - [Application de marche gratuite](https://arpente.app/fr/application-marche-gratuite/): Arpente est une application de marche gratuite pour iPhone : enregistre tes marches au GPS, vois ta distance, ta durée et ton dénivelé. Sans pub, sans compte.
 - [Randonnées au Québec](https://arpente.app/fr/randonnees-quebec/): 24 belles randonnées d’un jour au Québec : Gaspésie, Charlevoix, fjord du Saguenay, Cantons-de-l’Est et environs de Montréal. Distances, dénivelés, cartes.
-- [Randonnées au Canada](https://arpente.app/fr/randonnees-canada/): 15 belles randonnées d’un jour au Canada : Banff, Jasper, Kananaskis, lacs Joffre, le Chief, péninsule Bruce, Killarney, Nouvelle-Écosse et Terre-Neuve.
+- [Randonnées au Canada](https://arpente.app/fr/randonnees-canada/): 19 belles randonnées d’un jour dans chaque province du Canada : Banff, Jasper, la côte de la C.-B., les Prairies, l’Ontario, les Maritimes et Terre-Neuve.
 - [Marches à Montréal](https://arpente.app/fr/marches-montreal/): La piste du canal de Lachine, le mont Royal jusqu’au belvédère Kondiaronk et une boucle dans ton quartier : trois marches à Montréal à garder.
 - [Mont Albert](https://arpente.app/fr/randonnees-quebec/mont-albert/): Randonnée du mont Albert au parc national de la Gaspésie : 11,6 km aller-retour par le versant nord ou boucle de 17,3 km, environ 860 m de dénivelé.
 - [Acropole-des-Draveurs](https://arpente.app/fr/randonnees-quebec/acropole-des-draveurs/): Randonnée de l’Acropole-des-Draveurs au parc national des Hautes-Gorges-de-la-Rivière-Malbaie : environ 10,4 km aller-retour et 800 m de dénivelé.
@@ -138,6 +142,10 @@ Key facts:
 - [Grouse Grind](https://arpente.app/fr/randonnees-canada/grouse-grind/): Le Grouse Grind à North Vancouver : 2,5 km de montée, 800 m de dénivelé et 2 830 marches, en montée seulement, puis la télécabine pour descendre.
 - [Lion’s Head](https://arpente.app/fr/randonnees-canada/lions-head/): Randonnée au belvédère de Lion’s Head par le sentier Bruce, péninsule Bruce : environ 7 km aller-retour, au-dessus des falaises de la baie Georgienne.
 - [The Crack](https://arpente.app/fr/randonnees-canada/the-crack-killarney/): Randonnée The Crack au parc provincial Killarney : 6 km aller-retour selon Ontario Parks, environ 4 h, par une faille de blocs jusqu’à une crête de quartzite.
+- [Butte 70 Mile](https://arpente.app/fr/randonnees-canada/70-mile-butte/): Randonnée de la Butte 70 Mile au parc national des Prairies, en Saskatchewan : boucle de 2 km, environ 4 km du stationnement, au-dessus de la Frenchman.
+- [Ruisseau-Gorge](https://arpente.app/fr/randonnees-canada/gorge-creek/): Randonnée du sentier du Ruisseau-Gorge au parc national du Mont-Riding, au Manitoba : 6,4 km aller simple sur l’escarpement du Manitoba, fougères et prairie.
+- [Chutes Dickson](https://arpente.app/fr/randonnees-canada/dickson-falls/): Boucle des chutes Dickson au parc national Fundy, au Nouveau-Brunswick : 1,5 km de promenades et d’escaliers jusqu’à la chute la plus photographiée du parc.
+- [Dunes de Greenwich](https://arpente.app/fr/randonnees-canada/greenwich-dunes/): Randonnée du sentier des dunes de Greenwich au parc national de l’Île-du-Prince-Édouard : 4,6 km aller-retour, jusqu’aux plus grandes dunes de l’île.
 - [Canal de Lachine](https://arpente.app/fr/marches-montreal/canal-de-lachine/): La piste du canal de Lachine à Montréal, du Vieux-Port à Lachine : 14,5 km à plat, entre écluses, anciennes usines et marché Atwater. Carte et conseils.
 - [Mont Royal](https://arpente.app/fr/marches-montreal/mont-royal/): Monter au mont Royal du haut de la rue Peel : environ 1,4 km jusqu’au belvédère Kondiaronk, 2 km jusqu’à la croix, 150 m de dénivelé. Carte et conseils.
 
@@ -161,7 +169,7 @@ Key facts:
 - [Exportar GPX](https://arpente.app/es/exportar-gpx/): Cómo grabar una caminata o ruta en iPhone, exportarla como archivo GPX con Arpente y abrirla en otra app de mapas o senderismo. Gratis, sin cuenta.
 - [App para caminar gratis](https://arpente.app/es/app-caminar-gratis/): Arpente es una app gratis para caminar en iPhone: graba tus caminatas con GPS, consulta distancia, tiempo y desnivel, y lleva un diario. Sin anuncios ni cuenta.
 - [Rutas en Quebec](https://arpente.app/es/rutas-quebec/): 24 grandes rutas de un día en Quebec: Gaspesia, Charlevoix, el fiordo del Saguenay, los Cantones del Este y alrededor de Montreal. Distancias, desnivel, mapas.
-- [Rutas en Canadá](https://arpente.app/es/rutas-canada/): 15 grandes rutas de un día en Canadá: Banff, Jasper y Kananaskis, los lagos Joffre y el Chief en Columbia Británica, la península Bruce, Killarney y Terranova.
+- [Rutas en Canadá](https://arpente.app/es/rutas-canada/): 19 grandes rutas de un día en todas las provincias de Canadá: Banff, Jasper, la costa de Columbia Británica, las praderas, Ontario, las Marítimas y Terranova.
 - [Paseos en Montreal](https://arpente.app/es/paseos-montreal/): El camino del canal de Lachine, el mont Royal hasta el belvédère Kondiaronk y una vuelta por tu propio barrio: tres paseos en Montreal para grabar y guardar.
 - [Mont Albert](https://arpente.app/es/rutas-quebec/mont-albert/): Ruta al Mont Albert en el Parque Nacional de la Gaspésie: 11,6 km ida y vuelta por la cara norte o circuito de 17,3 km, unos 860 m de desnivel. Mapa y consejos.
 - [Acropole des Draveurs](https://arpente.app/es/rutas-quebec/acropole-des-draveurs/): Ruta a la Acropole des Draveurs en el Parque Nacional de las Hautes-Gorges-de-la-Rivière-Malbaie: unos 10,4 km ida y vuelta y 800 m de desnivel.
@@ -202,5 +210,9 @@ Key facts:
 - [Grouse Grind](https://arpente.app/es/rutas-canada/grouse-grind/): El Grouse Grind en North Vancouver: 2,5 km de subida, 800 m de desnivel y 2830 escalones, solo de subida, y luego el teleférico para bajar. Mapa y consejos.
 - [Lion’s Head](https://arpente.app/es/rutas-canada/lions-head/): Ruta al mirador de Lion’s Head por el Bruce Trail, península de Bruce: unos 7 km ida y vuelta, sobre los acantilados de la bahía Georgiana. Mapa y consejos.
 - [The Crack](https://arpente.app/es/rutas-canada/the-crack-killarney/): Ruta The Crack en el Parque Provincial Killarney: 6 km ida y vuelta según Ontario Parks, unas 4 h, por una grieta de bloques hasta una cresta de cuarcita.
+- [70 Mile Butte](https://arpente.app/es/rutas-canada/70-mile-butte/): Ruta de la 70 Mile Butte en el Parque Nacional Grasslands, Saskatchewan: un circuito de 2 km, unos 4 km desde el aparcamiento, sobre el valle del Frenchman.
+- [Gorge Creek](https://arpente.app/es/rutas-canada/gorge-creek/): Ruta del sendero Gorge Creek en el Parque Nacional Riding Mountain, Manitoba: 6,4 km solo ida por la escarpa de Manitoba, entre helechos y vistas de la pradera.
+- [Dickson Falls](https://arpente.app/es/rutas-canada/dickson-falls/): Circuito de Dickson Falls en el Parque Nacional Fundy, Nuevo Brunswick: 1,5 km de pasarelas y escaleras hasta la cascada más fotografiada del parque.
+- [Greenwich Dunes](https://arpente.app/es/rutas-canada/greenwich-dunes/): Ruta del sendero Greenwich Dunes en el Parque Nacional de la Isla del Príncipe Eduardo: 4,6 km ida y vuelta hasta las mayores dunas de la isla.
 - [Canal de Lachine](https://arpente.app/es/paseos-montreal/canal-de-lachine/): Caminar por el canal de Lachine en Montreal, del Viejo Puerto a Lachine: 14,5 km llanos, entre esclusas, antiguas fábricas y el mercado Atwater. Mapa y fotos.
 - [Mont Royal](https://arpente.app/es/paseos-montreal/mont-royal/): Subir al Mont Royal desde lo alto de la calle Peel: unos 1,4 km hasta el mirador Kondiaronk, 2 km hasta la cruz y 150 m de desnivel. Mapa, perfil y consejos.

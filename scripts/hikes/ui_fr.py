@@ -57,6 +57,7 @@ AREA_NAMES = {
     "south": "Montréal, Laurentides et Cantons-de-l’Est",
     "rockies": "Les Rocheuses, en Alberta",
     "bc": "Colombie-Britannique",
+    "prairies": "Les Prairies : Saskatchewan et Manitoba",
     "ontario": "Ontario",
     "atlantic": "Provinces de l’Atlantique",
 }
